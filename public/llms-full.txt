@@ -1,0 +1,630 @@
+# Port of Call: full catalog
+
+> Structured plain-text dump of every Port of Call vertical and provider, generated from the static catalogs. Links are Port of Call human handoff pages only; open them in a browser yourself and do not prefetch them.
+
+Index: https://portofcall.pneumaform.com/llms.txt . Agent Card: https://portofcall.pneumaform.com/.well-known/agent-card.json
+
+Agent-readiness flags are true/false only when verified by Port of Call; "unknown" means not verified. They are descriptive facts, not rankings or recommendations.
+
+Disclosure: Affiliate disclosure: Port of Call may earn a commission or flat fee if you click a provider link and make a purchase or request a quote, at no extra cost to you. Compensation never changes which providers are listed or their order.
+
+## Search, Web Scraping & Data APIs (portofcall-scraping)
+
+- Description: Directory of search, web scraping and data API providers.
+- Tier: Tier 1
+- Directory: https://portofcall.pneumaform.com/portofcall-scraping
+- MCP endpoint: https://portofcall.pneumaform.com/portofcall-scraping/mcp
+- Catalog JSON: https://portofcall.pneumaform.com/portofcall-scraping/catalog.json
+- Changes feed: https://portofcall.pneumaform.com/portofcall-scraping/changes
+- MCP matrix resource: portofcall://portofcall-scraping/matrix
+- Catalog version: 6 (2026-12-25); liveness: ok; last verified: 2026-12-25T15:31:13.677Z
+- Providers: 3 (listed alphabetically by name)
+
+### Apify (apify)
+- Category: scraping-platform
+- Summary: Cloud platform for running web scraping and automation tools (Actors) with an API and dataset storage.
+- Interface: web_clickout
+- Official site host: apify.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-scraping/go/apify?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-scraping/go/apify?src=mcp
+- Last verified: 2026-12-21
+
+### Bright Data (bright-data)
+- Category: scraping-and-proxy
+- Summary: Provider of proxy networks, web scraping APIs and web data collection products.
+- Interface: web_clickout
+- Official site host: brightdata.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-scraping/go/bright-data?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-scraping/go/bright-data?src=mcp
+- Last verified: 2026-12-21
+
+### ScrapingBee (scrapingbee)
+- Category: scraping-api
+- Summary: Web scraping API that returns page HTML, text or screenshots, with JavaScript rendering and proxy handling.
+- Interface: web_clickout
+- Official site host: www.scrapingbee.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=unknown, selfServeSignup=true, lastVerified=2026-12-24
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-scraping/go/scrapingbee?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-scraping/go/scrapingbee?src=mcp
+- Last verified: 2026-12-24
+
+## Web Hosting (portofcall-hosting)
+
+- Description: Directory of web hosting and cloud infrastructure providers.
+- Tier: Tier 1
+- Directory: https://portofcall.pneumaform.com/portofcall-hosting
+- MCP endpoint: https://portofcall.pneumaform.com/portofcall-hosting/mcp
+- Catalog JSON: https://portofcall.pneumaform.com/portofcall-hosting/catalog.json
+- Changes feed: https://portofcall.pneumaform.com/portofcall-hosting/changes
+- MCP matrix resource: portofcall://portofcall-hosting/matrix
+- Catalog version: 6 (2026-12-25); liveness: degraded; last verified: 2026-12-25T15:31:13.677Z
+- Providers: 13 (listed alphabetically by name)
+
+### AWS (aws)
+- Category: cloud-infrastructure
+- Summary: Amazon Web Services cloud platform offering virtual servers (Amazon EC2), storage, databases and managed services.
+- Interface: web_clickout
+- Official site host: aws.amazon.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-22
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/aws?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/aws?src=mcp
+- Last verified: 2026-12-22
+
+### Cloudways (cloudways)
+- Category: managed-cloud-hosting
+- Summary: Managed cloud hosting platform that deploys sites on third-party cloud infrastructure.
+- Interface: web_clickout
+- Official site host: www.cloudways.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=false, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/cloudways?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/cloudways?src=mcp
+- Last verified: 2026-12-21
+
+### DigitalOcean (digitalocean)
+- Category: cloud-infrastructure
+- Summary: Cloud infrastructure provider offering virtual machines (Droplets), managed databases and app hosting.
+- Interface: web_clickout
+- Official site host: www.digitalocean.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=false, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/digitalocean?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/digitalocean?src=mcp
+- Last verified: 2026-12-21
+
+### Fly.io (fly-io)
+- Category: app-hosting-platform
+- Summary: Application hosting platform that runs apps in lightweight virtual machines (Fly Machines) across regions.
+- Interface: web_clickout
+- Official site host: fly.io
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=unknown, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-22
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/fly-io?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/fly-io?src=mcp
+- Last verified: 2026-12-22
+
+### Google Cloud (google-cloud)
+- Category: cloud-infrastructure
+- Summary: Google's cloud platform offering virtual machines (Compute Engine), serverless compute, storage and databases.
+- Interface: web_clickout
+- Official site host: cloud.google.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-22
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/google-cloud?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/google-cloud?src=mcp
+- Last verified: 2026-12-22
+
+### Hetzner (hetzner)
+- Category: cloud-infrastructure
+- Summary: Cloud server provider offering shared and dedicated vCPU cloud servers with a REST API and CLI.
+- Interface: web_clickout
+- Official site host: www.hetzner.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=false, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-22
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/hetzner?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/hetzner?src=mcp
+- Last verified: 2026-12-22
+
+### Liquid Web (liquid-web)
+- Category: managed-hosting
+- Summary: Managed hosting provider offering VPS, dedicated servers and cloud hosting.
+- Interface: web_clickout
+- Official site host: www.liquidweb.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=unknown, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/liquid-web?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/liquid-web?src=mcp
+- Last verified: 2026-12-21
+
+### Oracle Cloud (oracle-cloud)
+- Category: cloud-infrastructure
+- Summary: Oracle Cloud Infrastructure (OCI) offering virtual machines, storage, databases and networking, with Always Free compute.
+- Interface: web_clickout
+- Official site host: www.oracle.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-22
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/oracle-cloud?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/oracle-cloud?src=mcp
+- Last verified: 2026-12-22
+
+### Railway (railway)
+- Category: app-hosting-platform
+- Summary: Application deployment platform for deploying services, databases and static sites from code or templates.
+- Interface: web_clickout
+- Official site host: railway.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=unknown, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-22
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/railway?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/railway?src=mcp
+- Last verified: 2026-12-22
+
+### Render (render)
+- Category: app-hosting-platform
+- Summary: Cloud application hosting platform for web services, static sites, background workers, cron jobs and databases.
+- Interface: web_clickout
+- Official site host: render.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=unknown, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-22
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/render?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/render?src=mcp
+- Last verified: 2026-12-22
+
+### SiteGround (siteground)
+- Category: shared-and-cloud-hosting
+- Summary: Web hosting provider offering shared, cloud and WordPress hosting.
+- Interface: web_clickout
+- Official site host: www.siteground.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=unknown, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/siteground?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/siteground?src=mcp
+- Last verified: 2026-12-21
+
+### Sucuri (sucuri)
+- Category: website-security
+- Summary: Website security platform offering a web application firewall (WAF), CDN, DDoS mitigation, and malware scanning and removal for hosted websites.
+- Interface: web_clickout
+- Official site host: sucuri.net
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=unknown, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: yes
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/sucuri?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/sucuri?src=mcp
+- Last verified: 2026-12-21
+
+### Vultr (vultr)
+- Category: cloud-infrastructure
+- Summary: Cloud compute provider offering virtual machines, bare metal and GPU instances.
+- Interface: web_clickout
+- Official site host: www.vultr.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=unknown, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-22
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-hosting/go/vultr?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-hosting/go/vultr?src=mcp
+- Last verified: 2026-12-22
+
+## Dev Tools & AI Productivity SaaS (portofcall-devtools)
+
+- Description: Directory of developer tools and AI productivity software.
+- Tier: Tier 1
+- Directory: https://portofcall.pneumaform.com/portofcall-devtools
+- MCP endpoint: https://portofcall.pneumaform.com/portofcall-devtools/mcp
+- Catalog JSON: https://portofcall.pneumaform.com/portofcall-devtools/catalog.json
+- Changes feed: https://portofcall.pneumaform.com/portofcall-devtools/changes
+- MCP matrix resource: portofcall://portofcall-devtools/matrix
+- Catalog version: 7 (2026-12-25); liveness: degraded; last verified: 2026-12-25T15:31:13.677Z
+- Providers: 5 (listed alphabetically by name)
+
+### Botpress (botpress)
+- Category: ai_voice_and_agents
+- Summary: Platform for building, deploying and monitoring AI agents and chatbots.
+- Interface: web_clickout
+- Official site host: botpress.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-devtools/go/botpress?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-devtools/go/botpress?src=mcp
+- Last verified: 2026-12-21
+
+### Devs.ai (devs-ai)
+- Category: ai_voice_and_agents
+- Summary: AI platform for teams to build and use AI agents and assistants.
+- Interface: web_clickout
+- Official site host: devs.ai
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=unknown, hasFreeTier=unknown, payAsYouGo=unknown, selfServeSignup=unknown, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-devtools/go/devs-ai?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-devtools/go/devs-ai?src=mcp
+- Last verified: 2026-12-21
+
+### ElevenLabs (elevenlabs)
+- Category: ai_voice_and_agents
+- Summary: AI voice platform offering text-to-speech, voice cloning and conversational AI agents.
+- Interface: web_clickout
+- Official site host: elevenlabs.io
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-devtools/go/elevenlabs?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-devtools/go/elevenlabs?src=mcp
+- Last verified: 2026-12-21
+
+### Envato (envato)
+- Category: digital_assets_and_templates
+- Summary: Digital assets marketplace (Envato Market and Envato Elements) for templates, themes, graphics, audio and video.
+- Interface: web_clickout
+- Official site host: elements.envato.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-devtools/go/envato?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-devtools/go/envato?src=mcp
+- Last verified: 2026-12-21
+
+### n8n (n8n)
+- Category: workflow_automation
+- Summary: Workflow automation platform for building integrations and AI agents, available as hosted n8n Cloud or self-hosted.
+- Interface: web_clickout
+- Official site host: n8n.io
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-devtools/go/n8n?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-devtools/go/n8n?src=mcp
+- Last verified: 2026-12-21
+
+## AI Compute, Sandboxes & Agent Infrastructure (portofcall-ai-infra)
+
+- Description: Directory of GPU and cloud compute, serverless sandboxes, inference APIs, headless browsers and backend infrastructure used to run AI agents.
+- Tier: Tier 1
+- Directory: https://portofcall.pneumaform.com/portofcall-ai-infra
+- MCP endpoint: https://portofcall.pneumaform.com/portofcall-ai-infra/mcp
+- Catalog JSON: https://portofcall.pneumaform.com/portofcall-ai-infra/catalog.json
+- Changes feed: https://portofcall.pneumaform.com/portofcall-ai-infra/changes
+- MCP matrix resource: portofcall://portofcall-ai-infra/matrix
+- Catalog version: 4 (2026-12-25); liveness: degraded; last verified: 2026-12-25T15:31:13.677Z
+- Providers: 8 (listed alphabetically by name)
+
+### Browserbase (browserbase)
+- Category: headless-browser
+- Summary: Headless browser infrastructure for AI agents, with a browser automation API and session tooling.
+- Interface: web_clickout
+- Official site host: www.browserbase.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-ai-infra/go/browserbase?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-ai-infra/go/browserbase?src=mcp
+- Last verified: 2026-12-21
+
+### Cloudflare Workers (cloudflare-workers)
+- Category: edge-serverless
+- Summary: Edge serverless compute platform with Workers AI inference and related developer platform services.
+- Interface: web_clickout
+- Official site host: workers.cloudflare.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-ai-infra/go/cloudflare-workers?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-ai-infra/go/cloudflare-workers?src=mcp
+- Last verified: 2026-12-21
+
+### DigitalOcean (digitalocean)
+- Category: cloud-compute
+- Summary: Cloud infrastructure provider offering virtual machines (Droplets), GPU instances, managed databases and app hosting.
+- Interface: web_clickout
+- Official site host: www.digitalocean.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=unknown, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-ai-infra/go/digitalocean?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-ai-infra/go/digitalocean?src=mcp
+- Last verified: 2026-12-21
+
+### E2B (e2b)
+- Category: code-sandbox
+- Summary: Cloud sandboxes for running AI-generated code in isolated environments.
+- Interface: web_clickout
+- Official site host: e2b.dev
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-ai-infra/go/e2b?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-ai-infra/go/e2b?src=mcp
+- Last verified: 2026-12-21
+
+### RunPod (runpod)
+- Category: gpu-cloud
+- Summary: GPU cloud for on-demand pods and serverless inference endpoints.
+- Interface: web_clickout
+- Official site host: www.runpod.io
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=unknown, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-ai-infra/go/runpod?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-ai-infra/go/runpod?src=mcp
+- Last verified: 2026-12-21
+
+### Supabase (supabase)
+- Category: backend-database
+- Summary: Managed Postgres backend with pgvector, authentication, storage and APIs.
+- Interface: web_clickout
+- Official site host: supabase.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=unknown, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-ai-infra/go/supabase?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-ai-infra/go/supabase?src=mcp
+- Last verified: 2026-12-21
+
+### Together AI (together-ai)
+- Category: inference-api
+- Summary: Inference, fine-tuning and dedicated endpoint platform for open models, with an API.
+- Interface: web_clickout
+- Official site host: www.together.ai
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=unknown, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-ai-infra/go/together-ai?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-ai-infra/go/together-ai?src=mcp
+- Last verified: 2026-12-21
+
+### Vultr (vultr)
+- Category: cloud-compute
+- Summary: Cloud compute provider offering virtual machines, bare metal and GPU instances.
+- Interface: web_clickout
+- Official site host: www.vultr.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=unknown, payAsYouGo=true, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-ai-infra/go/vultr?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-ai-infra/go/vultr?src=mcp
+- Last verified: 2026-12-21
+
+## B2B Commerce & Ops SaaS (portofcall-b2b-saas)
+
+- Description: Directory of B2B commerce, HR and operations software.
+- Tier: Tier 1
+- Directory: https://portofcall.pneumaform.com/portofcall-b2b-saas
+- MCP endpoint: https://portofcall.pneumaform.com/portofcall-b2b-saas/mcp
+- Catalog JSON: https://portofcall.pneumaform.com/portofcall-b2b-saas/catalog.json
+- Changes feed: https://portofcall.pneumaform.com/portofcall-b2b-saas/changes
+- MCP matrix resource: portofcall://portofcall-b2b-saas/matrix
+- Catalog version: 6 (2026-12-25); liveness: degraded; last verified: 2026-12-25T15:31:13.677Z
+- Providers: 6 (listed alphabetically by name)
+
+### Deel (deel)
+- Category: hr-ops
+- Summary: Global payroll, employer-of-record and contractor management platform.
+- Interface: web_clickout
+- Official site host: www.deel.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=false, payAsYouGo=false, selfServeSignup=false, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/deel?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/deel?src=mcp
+- Last verified: 2026-12-21
+
+### FreshBooks (freshbooks)
+- Category: accounting_invoicing_tax
+- Summary: Cloud accounting and invoicing software for small businesses and freelancers.
+- Interface: web_clickout
+- Official site host: www.freshbooks.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/freshbooks?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/freshbooks?src=mcp
+- Last verified: 2026-12-21
+
+### Quaderno (quaderno)
+- Category: accounting_invoicing_tax
+- Summary: Sales tax, VAT and GST calculation and tax-compliant invoicing for online businesses.
+- Interface: web_clickout
+- Official site host: www.quaderno.io
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=unknown, payAsYouGo=unknown, selfServeSignup=unknown, lastVerified=2026-12-24
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/quaderno?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/quaderno?src=mcp
+- Last verified: 2026-12-24
+
+### QuickBooks (quickbooks)
+- Category: accounting_invoicing_tax
+- Summary: Accounting software from Intuit for small businesses.
+- Interface: web_clickout
+- Official site host: quickbooks.intuit.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/quickbooks?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/quickbooks?src=mcp
+- Last verified: 2026-12-21
+
+### Rippling (rippling)
+- Category: hr-ops
+- Summary: Workforce management platform combining HR, payroll, IT and finance tools.
+- Interface: web_clickout
+- Official site host: www.rippling.com
+- Agent readiness: hasOfficialMcp=unknown, hasRestApi=true, hasFreeTier=false, payAsYouGo=false, selfServeSignup=false, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/rippling?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/rippling?src=mcp
+- Last verified: 2026-12-21
+
+### Shopify Partners (shopify-partners)
+- Category: commerce-platform
+- Summary: Shopify's partner program for developers, designers and agencies building on Shopify.
+- Interface: web_clickout
+- Official site host: www.shopify.com
+- Agent readiness: hasOfficialMcp=true, hasRestApi=true, hasFreeTier=true, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/shopify-partners?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-b2b-saas/go/shopify-partners?src=mcp
+- Last verified: 2026-12-21
+
+## SMB Formation & Registered Agents (portofcall-llc-formation)
+
+- Description: Directory of business formation and registered agent services.
+- Tier: Tier 1
+- Directory: https://portofcall.pneumaform.com/portofcall-llc-formation
+- MCP endpoint: https://portofcall.pneumaform.com/portofcall-llc-formation/mcp
+- Catalog JSON: https://portofcall.pneumaform.com/portofcall-llc-formation/catalog.json
+- Changes feed: https://portofcall.pneumaform.com/portofcall-llc-formation/changes
+- MCP matrix resource: portofcall://portofcall-llc-formation/matrix
+- Catalog version: 3 (2026-12-21); liveness: ok; last verified: 2026-12-25T15:31:13.677Z
+- Providers: 4 (listed alphabetically by name)
+
+### LawDepot (lawdepot)
+- Category: legal-document-templates
+- Summary: Online self-service legal document templates, including LLC operating agreements, business contracts, NDAs and employment agreements, for users in the US and Canada.
+- Interface: web_clickout
+- Official site host: www.lawdepot.com
+- Agent readiness: hasOfficialMcp=false, hasRestApi=false, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: yes
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-llc-formation/go/lawdepot?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-llc-formation/go/lawdepot?src=mcp
+- Last verified: 2026-12-21
+
+### LegalZoom (legalzoom)
+- Category: formation-service
+- Summary: Online legal services provider offering business formation and registered agent services.
+- Interface: web_clickout
+- Official site host: www.legalzoom.com
+- Agent readiness: hasOfficialMcp=false, hasRestApi=false, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-llc-formation/go/legalzoom?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-llc-formation/go/legalzoom?src=mcp
+- Last verified: 2026-12-21
+
+### Tailor Brands (tailor-brands)
+- Category: formation-service
+- Summary: Online platform offering LLC formation, branding and related business services.
+- Interface: web_clickout
+- Official site host: www.tailorbrands.com
+- Agent readiness: hasOfficialMcp=false, hasRestApi=false, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-llc-formation/go/tailor-brands?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-llc-formation/go/tailor-brands?src=mcp
+- Last verified: 2026-12-21
+
+### ZenBusiness (zenbusiness)
+- Category: formation-service
+- Summary: Online business formation and compliance services including registered agent service.
+- Interface: web_clickout
+- Official site host: www.zenbusiness.com
+- Agent readiness: hasOfficialMcp=false, hasRestApi=false, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-llc-formation/go/zenbusiness?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-llc-formation/go/zenbusiness?src=mcp
+- Last verified: 2026-12-21
+
+## Texas Grants, Rebates & Public-Bid Alerts for Licensed Contractors (portofcall-tx-grants)
+
+- Description: Neutral informational catalog of free public Texas and federal grant, rebate and public-bid portals, plus contractor bookkeeping and field-service software listings.
+- Tier: Tier 2
+- Directory: https://portofcall.pneumaform.com/portofcall-tx-grants
+- MCP endpoint: https://portofcall.pneumaform.com/portofcall-tx-grants/mcp
+- Catalog JSON: https://portofcall.pneumaform.com/portofcall-tx-grants/catalog.json
+- Changes feed: https://portofcall.pneumaform.com/portofcall-tx-grants/changes
+- MCP matrix resource: portofcall://portofcall-tx-grants/matrix
+- Catalog version: 2 (2026-12-25); liveness: degraded; last verified: 2026-12-25T15:31:13.677Z
+- Compliance notice: Port of Call is a neutral informational directory and alert catalog only. It does not quote, offer, or contract for regulated Texas trade work (such as HVAC, electrical or plumbing), and it does not charge or take contingent or percentage finder fees from federal or state awards (2 CFR 200.459(a) / FAR 3.4). No personal information is collected.
+- Providers: 9 (listed alphabetically by name)
+
+### FreshBooks (freshbooks)
+- Category: contractor-bookkeeping
+- Summary: Cloud accounting and invoicing software for small businesses, with estimates and time tracking.
+- Interface: web_clickout
+- Official site host: www.freshbooks.com
+- Agent readiness: hasOfficialMcp=false, hasRestApi=true, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-tx-grants/go/freshbooks?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-tx-grants/go/freshbooks?src=mcp
+- Last verified: 2026-12-21
+
+### Grants.gov (grants-gov)
+- Category: federal-grants
+- Summary: Federal grant opportunities search and program directory.
+- Interface: web_clickout
+- Official site host: www.grants.gov
+- Agent readiness: hasOfficialMcp=false, hasRestApi=true, hasFreeTier=true, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-tx-grants/go/grants-gov?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-tx-grants/go/grants-gov?src=mcp
+- Last verified: 2026-12-21
+
+### Jobber (jobber)
+- Category: field-service-software
+- Summary: Field service management software for quoting, scheduling and invoicing.
+- Interface: web_clickout
+- Official site host: www.getjobber.com
+- Agent readiness: hasOfficialMcp=false, hasRestApi=true, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-tx-grants/go/jobber?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-tx-grants/go/jobber?src=mcp
+- Last verified: 2026-12-21
+
+### QuickBooks Online (quickbooks-online)
+- Category: contractor-bookkeeping
+- Summary: Accounting and bookkeeping software from Intuit, used for invoicing and job costing.
+- Interface: web_clickout
+- Official site host: quickbooks.intuit.com
+- Agent readiness: hasOfficialMcp=false, hasRestApi=true, hasFreeTier=false, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-tx-grants/go/quickbooks-online?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-tx-grants/go/quickbooks-online?src=mcp
+- Last verified: 2026-12-21
+
+### SAM.gov Contract Opportunities (sam-gov)
+- Category: federal-contract-opportunities
+- Summary: Federal contract opportunities and public procurement notices, including Texas place-of-performance notices.
+- Interface: web_clickout
+- Official site host: sam.gov
+- Agent readiness: hasOfficialMcp=false, hasRestApi=true, hasFreeTier=true, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-tx-grants/go/sam-gov?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-tx-grants/go/sam-gov?src=mcp
+- Last verified: 2026-12-21
+
+### Take A Load Off, Texas (Oncor) (oncor-incentives)
+- Category: utility-energy-efficiency
+- Summary: Oncor energy-efficiency programs site with residential and business program information and contractor resources.
+- Interface: web_clickout
+- Official site host: www.takealoadofftexas.com
+- Agent readiness: hasOfficialMcp=false, hasRestApi=false, hasFreeTier=true, payAsYouGo=false, selfServeSignup=unknown, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-tx-grants/go/oncor-incentives?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-tx-grants/go/oncor-incentives?src=mcp
+- Last verified: 2026-12-21
+
+### Texas ESBD (TxSmartBuy) (tx-esbd)
+- Category: texas-public-bids
+- Summary: Official Texas Comptroller Electronic State Business Daily public-bid portal.
+- Interface: web_clickout
+- Official site host: www.txsmartbuy.gov
+- Agent readiness: hasOfficialMcp=false, hasRestApi=false, hasFreeTier=true, payAsYouGo=false, selfServeSignup=true, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-tx-grants/go/tx-esbd?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-tx-grants/go/tx-esbd?src=mcp
+- Last verified: 2026-12-21
+
+### Texas SECO Energy Rebates (HOMES / HEAR) (tx-seco-rebates)
+- Category: state-energy-programs
+- Summary: Texas State Energy Conservation Office information on HOMES/HEAR and state energy programs.
+- Interface: web_clickout
+- Official site host: comptroller.texas.gov
+- Agent readiness: hasOfficialMcp=false, hasRestApi=false, hasFreeTier=true, payAsYouGo=false, selfServeSignup=unknown, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-tx-grants/go/tx-seco-rebates?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-tx-grants/go/tx-seco-rebates?src=mcp
+- Last verified: 2026-12-21
+
+### USDA REAP (usda-reap)
+- Category: federal-energy-programs
+- Summary: Federal Rural Energy for America Program grants and loan guarantees for rural small businesses and agricultural producers.
+- Interface: web_clickout
+- Official site host: www.rd.usda.gov
+- Agent readiness: hasOfficialMcp=false, hasRestApi=false, hasFreeTier=true, payAsYouGo=false, selfServeSignup=unknown, lastVerified=2026-12-21
+- Referral program configured: no
+- Human handoff (web): https://portofcall.pneumaform.com/portofcall-tx-grants/go/usda-reap?src=web
+- Human handoff (agent): https://portofcall.pneumaform.com/portofcall-tx-grants/go/usda-reap?src=mcp
+- Last verified: 2026-12-21
+
+## Buyer guides
+
+- Shared vs. Managed VPS vs. Cloud Hosting: How to Pick the Right Tier: https://portofcall.pneumaform.com/guides/managed-web-hosting-buyer-guide
+- LLC Formation & Registered Agents: What to Compare Before Filing: https://portofcall.pneumaform.com/guides/llc-formation-and-registered-agent-guide
+- Web Scraping Platforms vs. Proxy and Scraping APIs: What to Compare: https://portofcall.pneumaform.com/guides/web-scraping-and-data-api-buyer-guide
+- B2B Commerce, HR, Payroll & Accounting Software: What Small Businesses Should Compare: https://portofcall.pneumaform.com/guides/b2b-commerce-and-ops-saas-buyer-guide
+- Cloud Servers, App Platforms & Free Tiers: Comparing Hosting Options for Developers: https://portofcall.pneumaform.com/guides/cloud-and-app-hosting-options-guide

@@ -1,0 +1,25 @@
+{
+  "name": "portofcall",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Port of Call: zero-budget, agent-centric referral directory. Cloudflare Pages/Workers Free Tier.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "node scripts/static-analysis.mjs",
+    "test": "vitest run",
+    "validate:catalogs": "vitest run test/catalogs.test.ts",
+    "dev": "wrangler dev",
+    "deploy": "echo 'Deploy requires owner approval: npx wrangler deploy' && exit 1",
+    "build:guides": "esbuild scripts/build-guides.ts --bundle --platform=node --format=esm | node --input-type=module"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/node": "^26.6.12",
+    "gpt-tokenizer": "^4.1.2",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.0"
+  }
+}

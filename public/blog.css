@@ -1,0 +1,56 @@
+/* Port of Call Blog local draft: industrial working portofcall styling on top of the shared Port of Call stylesheet. */
+.draft-ribbon{background:#fffbeb;border-bottom:1px solid #f59e0b;color:#78350f;text-align:center;font-size:.85rem;padding:.4rem 1rem}
+.prose pre,.article-section pre{background:#0f2336;color:#eef1f3;padding:1rem 1.1rem;border-radius:10px;border-left:4px solid #d9a323;overflow-x:auto;font-size:.82rem;line-height:1.5}
+.prose pre code,.article-section pre code{background:transparent;color:inherit;padding:0;font-size:inherit}
+
+/* Blog hero: deep navy panel, khaki/brass rules, squared corners */
+.blog-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:2rem;align-items:center;margin:1.2rem 0 1.6rem;padding:1.8rem 1.6rem 1.6rem;border-radius:12px;background:linear-gradient(160deg,#0f2336 0%,#173450 70%,#1d3a55 100%);color:#eef1f3;border:1px solid #0a1a29;border-top:6px solid transparent;border-image:none;box-shadow:inset 0 6px 0 #d9a323}
+.blog-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:repeating-linear-gradient(-45deg,#e0b13a 0 10px,#1d2329 10px 20px);opacity:.9}
+.blog-hero .eyebrow{color:#e0b13a;display:flex;align-items:center;gap:.5rem}
+.blog-hero .eyebrow::before{content:"";width:34px;height:12px;background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2036%2012'%3E%3Cg%20fill='none'%20stroke='%23e0b13a'%20stroke-width='2.4'%20stroke-linecap='square'%3E%3Cpath%20d='M4%202l5%204-5%204'/%3E%3Cpath%20d='M14%202l5%204-5%204'/%3E%3Cpath%20d='M24%202l5%204-5%204'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+.blog-hero h1{color:#fff;margin:.2rem 0 .8rem}
+.blog-hero .lead{color:#d9e0e6}
+.blog-hero .btn{background:#d9a323;border-color:#d9a323;border-bottom-color:#9c7414;color:#0f2336}
+.blog-hero .btn:hover{background:#e6b53c;color:#0f2336}
+.blog-hero .btn-outline{color:#f1e6cf;border-color:#b39a63;border-bottom-color:#b39a63;background:transparent}
+.blog-hero .btn-outline:hover{background:rgba(179,154,99,.18);color:#fff}
+
+/* Real Port of Call screenshots in squared steel frames */
+.product-shot{margin:0;border-radius:10px;overflow:hidden;background:#fff;border:1px solid #8e979e;outline:3px solid #0f2336;outline-offset:0;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.product-shot img{display:block;width:100%;height:auto}
+.product-shot figcaption{font-size:.78rem;color:#34404c;background:#e9e8e2;padding:.45rem .8rem;border-top:1px solid #cfd2d4;text-transform:uppercase;letter-spacing:.06em;font-family:var(--stencil)}
+.article-shell .product-shot{margin:1.2rem 0 1.4rem;outline-width:2px;box-shadow:0 4px 14px rgba(15,35,54,.18)}
+.short-post .article-section{margin-top:1.6rem}
+.short-post .article-section h2{padding-bottom:.3rem;border-bottom:1px solid #cfd2d4}
+.short-post .article-section h2::before{content:"";display:inline-block;width:.55rem;height:.55rem;margin-right:.55rem;background:#d9a323;border:1px solid #9c7414;vertical-align:.12em}
+
+.offer-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem;list-style:none;padding:0;margin:1rem 0}
+.offer-list li{border:1px solid #cfd2d4;border-top:3px solid #0f2336;border-left:4px solid #d9a323;border-radius:10px;padding:.8rem 1rem;background:#fff}
+.lead-guide-card{border-left:4px solid #d9a323}
+.badge{border-radius:10px}
+.article-meta-top .badge,.guide-card-top .badge{border-radius:10px}
+
+.checklist{list-style:none;padding-left:.2rem}
+.checklist li{position:relative;padding-left:1.5rem}
+.checklist li::before{content:"";position:absolute;left:0;top:.5em;width:12px;height:10px;background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2014%2012'%3E%3Cg%20fill='none'%20stroke='%23b5851a'%20stroke-width='2.4'%20stroke-linecap='square'%3E%3Cpath%20d='M2%202l4%204-4%204'/%3E%3Cpath%20d='M8%202l4%204-4%204'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+
+@media (max-width:860px){.blog-hero{grid-template-columns:1fr;padding:1.4rem 1.2rem 1.3rem}}
+main.wrap{min-height:0}
+
+/* Blog: Tron-style digital portofcall on top of the shared stylesheet */
+.blog-hero{border-radius:var(--r-lg,14px);background:linear-gradient(160deg,#070b12 0%,#0b1420 70%,#0d1a28 100%);border:1px solid #1d3a4a;box-shadow:inset 0 3px 0 rgba(56,232,255,.55);color:#e6f1f7;overflow:hidden}
+.blog-hero::after{height:2px;background:linear-gradient(90deg,transparent,#22d3ee 30%,#7df3ff 50%,#22d3ee 70%,transparent);opacity:1}
+.blog-hero .eyebrow{color:#38e8ff}
+.blog-hero .eyebrow::before{display:none}
+.blog-hero h1{color:#f2fcff}
+.blog-hero .lead{color:#b8c7d3}
+.blog-hero .btn{background:#d9a323;border-color:#d9a323;color:#0b0e12}
+.blog-hero .btn-outline{color:#7df3ff;border-color:#2f4557}
+.product-shot{border-radius:var(--r-lg,14px);border:1px solid #1d3a4a;outline:none;background:#05070c;overflow:hidden}
+.product-shot figcaption{background:var(--surface-2,#151c27);color:var(--fg-soft,#b8c7d3);border-top:1px solid var(--line,#1f2c3a)}
+.prose pre,.article-section pre{background:#05070c;border:1px solid #1d4a5c;border-left:1px solid #1d4a5c;border-radius:var(--r-md,12px);color:#c9f6ff}
+.offer-list li{background:var(--surface,#0f141c);border:1px solid var(--line,#1f2c3a);border-top:1px solid var(--line,#1f2c3a);border-left:1px solid var(--line,#1f2c3a);border-radius:var(--r-md,12px);color:var(--fg-soft,#b8c7d3)}
+.lead-guide-card{border-left:1px solid var(--line,#1f2c3a)}
+.badge,.article-meta-top .badge,.guide-card-top .badge{border-radius:999px}
+.short-post .article-section h2{border-bottom-color:var(--line,#1f2c3a)}
+.short-post .article-section h2::before{background:#38e8ff;border:1px solid #1d4a5c;border-radius:8px}

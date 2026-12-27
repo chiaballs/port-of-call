@@ -1,0 +1,31 @@
+# Port of Call - Cloudflare Workers Free Tier. Nothing here has been deployed.
+# Deploy only after the owner's explicit approval.
+name = "portofcall"
+main = "src/index.ts"
+compatibility_date = "2025-10-01"
+workers_dev = false
+
+# Static assets (public/) are served by the same Worker; unmatched paths fall through to src/index.ts.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+# Workers Analytics Engine (available on the free plan; check current limits before relying on it).
+[[analytics_engine_datasets]]
+binding = "ANALYTICS"
+dataset = "portofcall_events"
+
+# Private R2 bucket for opt-in ATIF v2.0 traces. Create it manually before enabling traces:
+#   npx wrangler r2 bucket create portofcall-traces
+# Tracing stays off unless TRACING_ENABLED = "true" AND the caller sends X-Port-of-Call-Trace-Consent: true.
+[vars]
+TRACING_ENABLED = "false"
+PUBLIC_ORIGIN = ""
+
+# Optional separate private bucket for webhook subscriptions (falls back to TRACE_BUCKET under the
+# webhooks/ prefix if unset). Subscriptions are disabled (503) when neither bucket is bound/created.
+# No cron trigger is configured: webhook delivery is an offline/scheduled helper only.
+# [[r2_buckets]]
+# binding = "WEBHOOK_BUCKET"
+# bucket_name = "portofcall-webhooks"

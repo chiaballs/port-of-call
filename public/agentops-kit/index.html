@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>Zero-Budget AgentOps &amp; Eval Kit · Port of Call</title>
+  <link rel="stylesheet" href="/agentops-kit/agentops-kit.css">
+<link rel="stylesheet" href="/legal-footer.css"></head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/">Port of Call</a>
+      <a href="/agentops-kit/portofcall-agentops-starter-kit-v1.zip">Download the free kit</a>
+    </header>
+    <main>
+      <section class="hero">
+        <p class="kicker">Open-core starter kit · $0 to run</p>
+        <h1>Zero-Budget AgentOps &amp; Eval Kit</h1>
+        <p class="lede">A free operating kit for solo builders who want multi-agent work that is checked, gated, and honest about what was not measured.</p>
+        <div class="actions">
+          <a class="btn" href="/agentops-kit/portofcall-agentops-starter-kit-v1.zip">Get the free starter kit</a>
+          <a class="btn secondary" href="#pro">Pro Bundle — $29 waitlist</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>What is in the kit</h2>
+        <div class="grid">
+          <article class="card"><h3>Two-key approval ladder</h3><p>Owner floor, independent review, and fail-closed holds for spend and publish decisions.</p></article>
+          <article class="card"><h3>Hygiene linter</h3><p>A standalone Python 3 check for forbidden tokens, personal-data patterns, and secret-shaped strings.</p></article>
+          <article class="card"><h3>Intent translator</h3><p>Nine rows that turn casual direction into a goal hierarchy and a binary rubric.</p></article>
+          <article class="card"><h3>Binary eval rubrics</h3><p>PASS/FAIL checks, with unmeasured items left unscored instead of guessed.</p></article>
+          <article class="card"><h3>Utilization schema</h3><p>Quota share, capacity, efficiency from 0 to 100 or −1 when unscored, and personal-first tags.</p></article>
+          <article class="card"><h3>MIT license</h3><p>Copy, adapt, and reuse the templates. The download is the README plus the templates.</p></article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Real-world proof</h2>
+        <div class="proof">
+          <article class="card">
+            <h3>Port of Call</h3>
+            <p><a href="https://portofcall.pneumaform.com/">portofcall.pneumaform.com</a> was checked after its deploy: 73/73 sitemap URLs returned HTTP 200. The site runs on a $0 Cloudflare Workers and D1 setup, including the email-capture endpoint.</p>
+          </article>
+          <article class="card">
+            <h3>Specform 3D</h3>
+            <p><a href="https://specform.pneumaform.com/">specform.pneumaform.com</a> catalog files were checked with headless PrusaSlicer 2.9.2: 89 STL files tested, 89 sliced to valid G-code with clean manifold meshes, 0 failed. 74 fit a 220 mm bed as exported; 6 fit that bed only when rotated or split; 9 need a 256 mm bed or split files.</p>
+          </article>
+        </div>
+        <article class="card">
+          <h3>Blind A/B rubric evidence</h3>
+          <p>A blind promotion-framing pilot used 6 tasks and 24 checks per arm. The neutral arm scored 24/24. The promotion-framed arm scored 24/24. Delta: 0.0 percentage points. Combined: 48/48. Verdict: placebo / null. Both arms were already at the ceiling, so the result supports clear specs and binary constraints, not pep-talk framing. This is one pilot (k = 1).</p>
+        </article>
+      </section>
+
+      <section id="download">
+        <h2>Download the free kit</h2>
+        <p class="note">Free starter kit. Submitting the form records the email with the Port of Call signup list and opens the download page for the checklist tied to that form.</p>
+        <p><a class="btn" href="/agentops-kit/portofcall-agentops-starter-kit-v1.zip">Download portofcall-agentops-starter-kit-v1.zip</a></p>
+        <form method="post" action="/api/subscribe">
+          <input type="hidden" name="project" value="port-of-call">
+          <input type="hidden" name="lead_magnet" value="port-of-call-mcp-quickstart-checklist">
+          <input type="hidden" name="utm_source" value="portofcall-site">
+          <input type="hidden" name="utm_medium" value="agentops-kit">
+          <input type="hidden" name="utm_campaign" value="agentops-starter-kit">
+          <div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+          <label for="email">Email address</label>
+          <p><input id="email" name="email" type="email" maxlength="254" required placeholder="you@example.com"></p>
+          <button class="btn" type="submit">Join the Port of Call list</button>
+        </form>
+        <p class="note">No spam. Unsubscribe anytime in one click. The live signup endpoint currently delivers the Port of Call MCP quickstart checklist on the confirmation page. The starter-kit zip is the direct download above.</p>
+      </section>
+
+      <section id="pro">
+        <h2>Pro Bundle ($29 — Coming Soon / Waitlist)</h2>
+        <p>The Pro Bundle is planned as the expanded pack: the same open-core templates plus worked examples. Checkout is not open. Stripe on this account is still in test mode, so this page does not link to a live payment.</p>
+        <p><a class="btn secondary" href="#download">Join the waitlist with the email form</a></p>
+      </section>
+    </main>
+    <footer>
+      <p class="muted">Port of Call · AgentOps kit · Informational product page. <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/disclosures">Disclosures</a></p>
+    </footer>
+  </div>
+<!-- legal-footer:start -->
+<footer class="site-footer lf-footer lf-poc" data-legal-footer="port-of-call">
+<div class="wrap footer-inner">
+<div class="footer-brand"><a class="brand" href="/">Port of Call</a></div>
+<nav class="footer-nav" aria-label="Policies"><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a> · <a href="/disclosures">Disclosures</a> · <a href="/contact">Contact</a></nav>
+</div>
+</footer>
+<!-- legal-footer:end -->
+</body>
+</html>

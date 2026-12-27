@@ -1,0 +1,41 @@
+
+/* Shared legal footer. Contained boxes are rounded (Rule 6). No scripts. */
+.lf-footer{box-sizing:border-box}
+.lf-footer *,.lf-footer *::before,.lf-footer *::after{box-sizing:border-box}
+
+/* Specform 3D: light cream, Fraunces headings, Inter body */
+.lf-specform{margin:2rem auto 1.25rem;padding:0 1rem;background:transparent;border:0;color:#141a24;font-family:"Inter",system-ui,sans-serif}
+.lf-specform .lf-card{max-width:960px;margin:0 auto;padding:1.25rem 1.35rem 1.15rem;border:1px solid #e3e6ee;border-radius:18px;background:#fffdf9;box-shadow:0 1px 3px rgba(20,26,36,.05)}
+.lf-specform .lf-brand{margin:0 0 .7rem;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.25rem;color:#141a24}
+.lf-links{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 .9rem;padding:0}
+.lf-links a{display:inline-block;padding:.32rem .8rem;border:1px solid #d5dbe8;border-radius:999px;background:#fff;color:#173a9e;text-decoration:none;font-size:.9rem;font-weight:600}
+.lf-links a:hover{background:#e8ecf6}
+.lf-links a:focus-visible{outline:3px solid #1f4fd1;outline-offset:2px}
+.lf-specform .lf-disclaimer{margin:.2rem 0 .7rem;padding:.75rem .9rem;border:1px solid #ecd6a4;border-radius:14px;background:#fffaf0;color:#3f3a2c;font-size:.92rem;line-height:1.55}
+.lf-specform .lf-copy{margin:0;color:#4d5768;font-size:.86rem}
+
+/* Specform legal pages */
+.lf-legal-page{margin:0;background:#fbfaf8;color:#141a24;font-family:"Inter",system-ui,sans-serif;line-height:1.6}
+.lf-legal-page main{max-width:820px;margin:0 auto;padding:1.2rem 1rem 0}
+.lf-legal-shell{padding:1.4rem 1.45rem 1.5rem;border:1px solid #e3e6ee;border-radius:20px;background:#fffdf9}
+.lf-legal-shell h1{margin:.15rem 0 .6rem;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;color:#141a24}
+.lf-legal-shell h2{margin:1.5rem 0 .4rem;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.25rem;color:#141a24}
+.lf-legal-shell p,.lf-legal-shell li{color:#3b4556}
+.lf-legal-shell a{color:#173a9e}
+.lf-kicker{margin:0;color:#173a9e;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.lf-legal-nav{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1rem}
+.lf-legal-nav a{display:inline-block;padding:.3rem .8rem;border:1px solid #d5dbe8;border-radius:999px;background:#fff;color:#173a9e;text-decoration:none;font-size:.9rem;font-weight:600}
+.lf-callout{margin:1rem 0;padding:.8rem .95rem;border:1px solid #ecd6a4;border-radius:14px;background:#fffaf0;color:#3f3a2c}
+
+/* Port of Call: dark orbital footer, high-contrast legal panel */
+footer.site-footer.lf-poc{margin:2rem 1rem 1.1rem;padding:1.6rem 0 1.3rem;border:1px solid #1f2c3a;border-radius:18px;background:#05070c;color:#d5e2ec}
+footer.site-footer.lf-poc .footer-brand .muted,
+footer.site-footer.lf-poc .muted,
+footer.site-footer.lf-poc .footer-nav a{color:#d5e2ec}
+footer.site-footer.lf-poc .footer-nav strong{color:#e6f1f7}
+footer.site-footer.lf-poc .brand{color:#7fdcf0}
+footer.site-footer.lf-poc a{color:#7fdcf0}
+.lf-legal-panel{margin-top:1.2rem;padding:1rem 1.05rem;border:1px solid #1f4a5c;border-radius:14px;background:#0b121a;color:#e6f1f7}
+.lf-legal-panel .lf-disclaimer,.lf-legal-panel .lf-ftc,.lf-legal-panel .footer-disclosure{margin:.35rem 0;color:#e6f1f7;border-top:0;padding-top:0}
+.lf-legal-panel .lf-ftc{margin-top:.7rem}
+.lf-legal-panel a{color:#7fdcf0}

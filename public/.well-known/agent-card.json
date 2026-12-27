@@ -1,0 +1,314 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Port of Call",
+  "description": "Structured, queryable spec sheet for AI agents and their builders, with one Remote MCP endpoint per vertical and a cross-vertical JSON spec sheet. Returns structured, objectively sorted provider specs and facts and human handoff links. No authentication, no accounts, no personal information collected.",
+  "url": "https://portofcall.pneumaform.com/",
+  "preferredTransport": "MCP-STREAMABLE-HTTP",
+  "additionalInterfaces": [
+    {
+      "url": "https://portofcall.pneumaform.com/",
+      "transport": "HTTP"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-scraping/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-hosting/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-devtools/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-ai-infra/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-b2b-saas/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-llc-formation/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-tx-grants/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "url": "https://portofcall.pneumaform.com/",
+      "protocolBinding": "HTTP",
+      "protocolVersion": "1.1"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-scraping/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-hosting/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-devtools/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-ai-infra/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-b2b-saas/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-llc-formation/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    },
+    {
+      "url": "https://portofcall.pneumaform.com/portofcall-tx-grants/mcp",
+      "protocolBinding": "MCP-STREAMABLE-HTTP",
+      "protocolVersion": "2025-06-18"
+    }
+  ],
+  "provider": {
+    "organization": "Port of Call",
+    "url": "https://portofcall.pneumaform.com/"
+  },
+  "version": "0.1.0",
+  "documentationUrl": "https://portofcall.pneumaform.com/llms.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "securitySchemes": {},
+  "security": [],
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "portofcall-scraping-discovery",
+      "name": "Search, Web Scraping & Data APIs: provider discovery and filtering",
+      "description": "Directory of search, web scraping and data API providers. Discover and filter listed providers via the portofcall-scraping Remote MCP endpoint and return structured facts with human handoff links.",
+      "tags": [
+        "portofcall-scraping",
+        "directory",
+        "discovery",
+        "filtering",
+        "mcp"
+      ],
+      "examples": [
+        "List providers in Search, Web Scraping & Data APIs",
+        "Filter Search, Web Scraping & Data APIs providers with hasOfficialMcp=true"
+      ]
+    },
+    {
+      "id": "portofcall-hosting-discovery",
+      "name": "Web Hosting: provider discovery and filtering",
+      "description": "Directory of web hosting and cloud infrastructure providers. Discover and filter listed providers via the portofcall-hosting Remote MCP endpoint and return structured facts with human handoff links.",
+      "tags": [
+        "portofcall-hosting",
+        "directory",
+        "discovery",
+        "filtering",
+        "mcp"
+      ],
+      "examples": [
+        "List providers in Web Hosting",
+        "Filter Web Hosting providers with hasOfficialMcp=true"
+      ]
+    },
+    {
+      "id": "portofcall-devtools-discovery",
+      "name": "Dev Tools & AI Productivity SaaS: provider discovery and filtering",
+      "description": "Directory of developer tools and AI productivity software. Discover and filter listed providers via the portofcall-devtools Remote MCP endpoint and return structured facts with human handoff links.",
+      "tags": [
+        "portofcall-devtools",
+        "directory",
+        "discovery",
+        "filtering",
+        "mcp"
+      ],
+      "examples": [
+        "List providers in Dev Tools & AI Productivity SaaS",
+        "Filter Dev Tools & AI Productivity SaaS providers with hasOfficialMcp=true"
+      ]
+    },
+    {
+      "id": "portofcall-ai-infra-discovery",
+      "name": "AI Compute, Sandboxes & Agent Infrastructure: provider discovery and filtering",
+      "description": "Directory of GPU and cloud compute, serverless sandboxes, inference APIs, headless browsers and backend infrastructure used to run AI agents. Discover and filter listed providers via the portofcall-ai-infra Remote MCP endpoint and return structured facts with human handoff links.",
+      "tags": [
+        "portofcall-ai-infra",
+        "directory",
+        "discovery",
+        "filtering",
+        "mcp"
+      ],
+      "examples": [
+        "List providers in AI Compute, Sandboxes & Agent Infrastructure",
+        "Filter AI Compute, Sandboxes & Agent Infrastructure providers with hasOfficialMcp=true"
+      ]
+    },
+    {
+      "id": "portofcall-b2b-saas-discovery",
+      "name": "B2B Commerce & Ops SaaS: provider discovery and filtering",
+      "description": "Directory of B2B commerce, HR and operations software. Discover and filter listed providers via the portofcall-b2b-saas Remote MCP endpoint and return structured facts with human handoff links.",
+      "tags": [
+        "portofcall-b2b-saas",
+        "directory",
+        "discovery",
+        "filtering",
+        "mcp"
+      ],
+      "examples": [
+        "List providers in B2B Commerce & Ops SaaS",
+        "Filter B2B Commerce & Ops SaaS providers with hasOfficialMcp=true"
+      ]
+    },
+    {
+      "id": "portofcall-llc-formation-discovery",
+      "name": "SMB Formation & Registered Agents: provider discovery and filtering",
+      "description": "Directory of business formation and registered agent services. Discover and filter listed providers via the portofcall-llc-formation Remote MCP endpoint and return structured facts with human handoff links.",
+      "tags": [
+        "portofcall-llc-formation",
+        "directory",
+        "discovery",
+        "filtering",
+        "mcp"
+      ],
+      "examples": [
+        "List providers in SMB Formation & Registered Agents",
+        "Filter SMB Formation & Registered Agents providers with hasOfficialMcp=true"
+      ]
+    },
+    {
+      "id": "portofcall-tx-grants-discovery",
+      "name": "Texas Grants, Rebates & Public-Bid Alerts for Licensed Contractors: provider discovery and filtering",
+      "description": "Neutral informational catalog of free public Texas and federal grant, rebate and public-bid portals, plus contractor bookkeeping and field-service software listings. Discover and filter listed providers via the portofcall-tx-grants Remote MCP endpoint and return structured facts with human handoff links. Port of Call is a neutral informational directory and alert catalog only. It does not quote, offer, or contract for regulated Texas trade work (such as HVAC, electrical or plumbing), and it does not charge or take contingent or percentage finder fees from federal or state awards (2 CFR 200.459(a) / FAR 3.4). No personal information is collected.",
+      "tags": [
+        "portofcall-tx-grants",
+        "directory",
+        "discovery",
+        "filtering",
+        "mcp"
+      ],
+      "examples": [
+        "List providers in Texas Grants, Rebates & Public-Bid Alerts for Licensed Contractors",
+        "Filter Texas Grants, Rebates & Public-Bid Alerts for Licensed Contractors providers with hasOfficialMcp=true"
+      ]
+    },
+    {
+      "id": "portofcall-spec-sheet",
+      "name": "Port of Call cross-vertical spec sheet",
+      "description": "Query https://portofcall.pneumaform.com/spec-sheet.json for structured provider specs (verified starting monthly USD price or null, pricing model, free tier and limits, API support, MCP support, use-case tags) with human handoff links. Filters: vertical, category, query, maxPriceMonthlyUsd, freeTierOnly, apiRequired, mcpRequired, bestFor.",
+      "tags": [
+        "spec-sheet",
+        "pricing",
+        "free-tier",
+        "api",
+        "mcp",
+        "filtering"
+      ],
+      "examples": [
+        "Find a scraping API under $50/mo with a free tier",
+        "Which workflow automation tools have an official MCP server?"
+      ]
+    },
+    {
+      "id": "portofcall-catalog-index",
+      "name": "Port of Call catalog index and change feeds",
+      "description": "Read the LLM-friendly index (/llms.txt), the full catalog dump (/llms-full.txt) and per-vertical compact change feeds (/<vertical>/changes).",
+      "tags": [
+        "index",
+        "llms.txt",
+        "changes"
+      ],
+      "examples": [
+        "What verticals does Port of Call cover?"
+      ]
+    }
+  ],
+  "x-portofcall": {
+    "authentication_required": false,
+    "collects_personal_information": false,
+    "spec_sheet": "https://portofcall.pneumaform.com/spec-sheet.json",
+    "llms_txt": "https://portofcall.pneumaform.com/llms.txt",
+    "llms_full_txt": "https://portofcall.pneumaform.com/llms-full.txt",
+    "handoff_policy": "Present human handoff links (/{vertical}/go/{provider}?src=mcp) to the human; do not prefetch or follow them automatically.",
+    "verticals": [
+      {
+        "slug": "portofcall-scraping",
+        "name": "Search, Web Scraping & Data APIs",
+        "mcp": "https://portofcall.pneumaform.com/portofcall-scraping/mcp",
+        "changes": "https://portofcall.pneumaform.com/portofcall-scraping/changes",
+        "catalog": "https://portofcall.pneumaform.com/portofcall-scraping/catalog.json"
+      },
+      {
+        "slug": "portofcall-hosting",
+        "name": "Web Hosting",
+        "mcp": "https://portofcall.pneumaform.com/portofcall-hosting/mcp",
+        "changes": "https://portofcall.pneumaform.com/portofcall-hosting/changes",
+        "catalog": "https://portofcall.pneumaform.com/portofcall-hosting/catalog.json"
+      },
+      {
+        "slug": "portofcall-devtools",
+        "name": "Dev Tools & AI Productivity SaaS",
+        "mcp": "https://portofcall.pneumaform.com/portofcall-devtools/mcp",
+        "changes": "https://portofcall.pneumaform.com/portofcall-devtools/changes",
+        "catalog": "https://portofcall.pneumaform.com/portofcall-devtools/catalog.json"
+      },
+      {
+        "slug": "portofcall-ai-infra",
+        "name": "AI Compute, Sandboxes & Agent Infrastructure",
+        "mcp": "https://portofcall.pneumaform.com/portofcall-ai-infra/mcp",
+        "changes": "https://portofcall.pneumaform.com/portofcall-ai-infra/changes",
+        "catalog": "https://portofcall.pneumaform.com/portofcall-ai-infra/catalog.json"
+      },
+      {
+        "slug": "portofcall-b2b-saas",
+        "name": "B2B Commerce & Ops SaaS",
+        "mcp": "https://portofcall.pneumaform.com/portofcall-b2b-saas/mcp",
+        "changes": "https://portofcall.pneumaform.com/portofcall-b2b-saas/changes",
+        "catalog": "https://portofcall.pneumaform.com/portofcall-b2b-saas/catalog.json"
+      },
+      {
+        "slug": "portofcall-llc-formation",
+        "name": "SMB Formation & Registered Agents",
+        "mcp": "https://portofcall.pneumaform.com/portofcall-llc-formation/mcp",
+        "changes": "https://portofcall.pneumaform.com/portofcall-llc-formation/changes",
+        "catalog": "https://portofcall.pneumaform.com/portofcall-llc-formation/catalog.json"
+      },
+      {
+        "slug": "portofcall-tx-grants",
+        "name": "Texas Grants, Rebates & Public-Bid Alerts for Licensed Contractors",
+        "mcp": "https://portofcall.pneumaform.com/portofcall-tx-grants/mcp",
+        "changes": "https://portofcall.pneumaform.com/portofcall-tx-grants/changes",
+        "catalog": "https://portofcall.pneumaform.com/portofcall-tx-grants/catalog.json"
+      }
+    ]
+  }
+}

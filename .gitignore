@@ -1,0 +1,17 @@
+node_modules
+node_modules/
+.wrangler/
+dist/
+coverage/
+.dev.vars
+.env
+.env.*
+*.log
+.DS_Store
+
+# Internal drafts and pruned archives kept on disk, excluded from the local release package.
+REBRAND-BRIEF.md
+docs/MCP-REGISTRY-SUBMISSIONS.md
+docs/HOSTING-REFERRAL-DRAFTS.md
+docs/GUIDE-WIDGET-SPEC.md
+archive/

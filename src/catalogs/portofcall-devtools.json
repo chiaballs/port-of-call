@@ -1,0 +1,313 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "portofcall-devtools",
+  "name": "Dev Tools & AI Productivity SaaS",
+  "tier": 1,
+  "description": "Directory of developer tools and AI productivity software.",
+  "version": 7,
+  "updated": "2026-12-25",
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-19",
+      "code": "init",
+      "summary": "init"
+    },
+    {
+      "version": 2,
+      "date": "2026-12-19",
+      "code": "network_only",
+      "summary": "network-only"
+    },
+    {
+      "version": 3,
+      "date": "2026-12-19",
+      "code": "providers_added",
+      "summary": "added"
+    },
+    {
+      "version": 4,
+      "date": "2026-12-19",
+      "code": "providers_added",
+      "summary": "providers added"
+    },
+    {
+      "version": 5,
+      "date": "2026-12-21",
+      "code": "decision_data",
+      "summary": "add devtools decision data"
+    },
+    {
+      "version": 6,
+      "date": "2026-12-21",
+      "code": "providers_added",
+      "summary": "add n8n workflow automation"
+    },
+    {
+      "version": 7,
+      "date": "2026-12-25",
+      "code": "liveness_change",
+      "summary": "2 liveness -> degraded"
+    }
+  ],
+  "insuranceDirectory": false,
+  "providers": [
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "summary": "AI voice platform offering text-to-speech, voice cloning and conversational AI agents.",
+      "category": "ai_voice_and_agents",
+      "interfaceType": "web_clickout",
+      "network": "partnerstack",
+      "networkEvidenceUrl": "https://elevenlabs.io/affiliates",
+      "networkCheckedOn": "2026-12-19",
+      "destinationUrl": "https://elevenlabs.io/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Official MCP server, REST API, CLI, webhooks, and Python/TypeScript SDKs.",
+        "Free tier includes monthly character quota for non-commercial testing.",
+        "SOC 2 and GDPR compliance with optional data residency."
+      ],
+      "factsNote": "Verified from official ElevenLabs docs and compliance portal on 2026-12-21.",
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": true,
+        "payAsYouGo": true,
+        "selfServeSignup": true,
+        "hasWebhooks": "yes",
+        "hasCli": "yes",
+        "hasSdk": "yes",
+        "soc2": "yes",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Monthly or annual"
+        },
+        "freeTierLimits": "Monthly character quota with non-commercial attribution requirements.",
+        "coverage": "Global API",
+        "fallbackFor": [
+          {
+            "id": "botpress",
+            "reasonCode": "voice_first_ai_agent_alternative"
+          }
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Official ElevenLabs documentation and compliance portal.",
+        "dealbreakers": [
+          "Free tier requires attribution and does not include a commercial license.",
+          "Unused monthly character credits do not roll over indefinitely across all tiers."
+        ]
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "botpress",
+      "name": "Botpress",
+      "summary": "Platform for building, deploying and monitoring AI agents and chatbots.",
+      "category": "ai_voice_and_agents",
+      "interfaceType": "web_clickout",
+      "network": "partnerstack",
+      "networkEvidenceUrl": "https://botpress.com/partners",
+      "networkCheckedOn": "2026-12-19",
+      "destinationUrl": "https://botpress.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Visual and code-based AI agent builder with REST API, webhooks, CLI, and SDK.",
+        "Free pay-as-you-go starter tier available for building and testing bots.",
+        "Self-serve signup with usage-based add-ons."
+      ],
+      "factsNote": "Verified from official Botpress documentation on 2026-12-21.",
+      "agentReadiness": {
+        "hasOfficialMcp": "unknown",
+        "hasRestApi": true,
+        "hasFreeTier": true,
+        "payAsYouGo": true,
+        "selfServeSignup": true,
+        "lastVerified": "2026-12-21",
+        "hasWebhooks": "yes",
+        "hasCli": "yes",
+        "hasSdk": "yes"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Monthly or pay-as-you-go"
+        },
+        "freeTierLimits": "Pay-as-you-go starter tier with monthly message and bot limits.",
+        "coverage": "Global cloud platform",
+        "fallbackFor": [
+          {
+            "id": "elevenlabs",
+            "reasonCode": "workflow_chatbot_builder_alternative"
+          }
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Official Botpress docs and legal policies.",
+        "dealbreakers": [
+          "AI model token spend is billed at pass-through usage on top of platform limits once free credits are exhausted.",
+          "Higher table row and bot concurrency limits require paid workspaces."
+        ]
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "devs-ai",
+      "name": "Devs.ai",
+      "summary": "AI platform for teams to build and use AI agents and assistants.",
+      "category": "ai_voice_and_agents",
+      "interfaceType": "web_clickout",
+      "network": "partnerstack",
+      "networkEvidenceUrl": "https://market.partnerstack.com/program/devsai",
+      "networkCheckedOn": "2026-12-19",
+      "destinationUrl": "https://devs.ai/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Team AI assistant and agent workspace platform."
+      ],
+      "factsNote": "Verified from official Devs.ai public site on 2026-12-21.",
+      "agentReadiness": {
+        "hasOfficialMcp": "unknown",
+        "hasRestApi": "unknown",
+        "hasFreeTier": "unknown",
+        "payAsYouGo": "unknown",
+        "selfServeSignup": "unknown",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "unknown",
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Official Devs.ai public site."
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "envato",
+      "name": "Envato",
+      "summary": "Digital assets marketplace (Envato Market and Envato Elements) for templates, themes, graphics, audio and video.",
+      "category": "digital_assets_and_templates",
+      "interfaceType": "web_clickout",
+      "network": "impact",
+      "networkEvidenceUrl": "https://www.envato.com/affiliates/",
+      "networkCheckedOn": "2026-12-19",
+      "destinationUrl": "https://elements.envato.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Envato Elements offers subscription downloads; Envato Market offers per-item licenses.",
+        "REST API available for Market catalog and license verification.",
+        "No permanent free subscription tier."
+      ],
+      "factsNote": "Verified from official Envato documentation on 2026-12-21.",
+      "agentReadiness": {
+        "hasOfficialMcp": "unknown",
+        "hasRestApi": true,
+        "hasFreeTier": false,
+        "payAsYouGo": false,
+        "selfServeSignup": true,
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "unknown",
+          "minTerm": "Monthly or annual (Elements)"
+        },
+        "coverage": "Global digital marketplace",
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Official Envato public documentation.",
+        "dealbreakers": [
+          "Commercial license covers items registered while subscribed; new projects cannot reuse downloaded assets after cancellation.",
+          "No free tier for full asset downloads."
+        ]
+      },
+      "liveness": "degraded",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "summary": "Workflow automation platform for building integrations and AI agents, available as hosted n8n Cloud or self-hosted.",
+      "category": "workflow_automation",
+      "interfaceType": "web_clickout",
+      "network": "partnerstack",
+      "networkEvidenceUrl": "https://n8n.io/affiliates/",
+      "networkCheckedOn": "2026-12-21",
+      "destinationUrl": "https://n8n.io/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Visual node-based workflow automation with AI Agent, MCP Server Trigger, MCP Client, and instance-level MCP server for external AI clients.",
+        "Public REST API, n8n CLI for remote and agent access, Server CLI for self-hosted instances, and Webhook trigger nodes.",
+        "Hosted n8n Cloud offers a free trial with no credit card required; a free self-hosted Community Edition is available on GitHub.",
+        "Security program aligned to SOC 2 with annual independent audits; n8n Cloud includes a GDPR Data Processing Agreement with Standard Contractual Clauses."
+      ],
+      "factsNote": "Verified from n8n.io pricing, security and affiliate pages and docs.n8n.io on 2026-12-21. Pricing not listed.",
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": true,
+        "payAsYouGo": false,
+        "selfServeSignup": true,
+        "hasWebhooks": "yes",
+        "hasCli": "yes",
+        "hasSdk": "unknown",
+        "soc2": "yes",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "unknown",
+          "minTerm": "Cloud free trial, then monthly or annual subscription"
+        },
+        "freeTierLimits": "Time-limited n8n Cloud free trial (public REST API not available during trial); free self-hosted Community Edition requires operating your own server.",
+        "coverage": "n8n Cloud hosted by n8n, or self-hosted on your own infrastructure",
+        "dealbreakers": [
+          "The public n8n REST API is not available during the free trial.",
+          "There is no permanent free n8n Cloud tier; free use beyond the trial requires self-hosting the Community Edition.",
+          "The self-hosted Community Edition is under the fair-code Sustainable Use License, which restricts commercial hosting or white-label use.",
+          "SSO/LDAP, multiple environments, and Git version control are limited to higher self-hosted Business or Enterprise plans."
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "n8n.io pricing, security and affiliates pages; docs.n8n.io API, MCP, CLI and license docs."
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    }
+  ],
+  "lastVerified": "2026-12-25T15:31:13.677Z",
+  "liveness": "degraded"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.chiaballs/portofcall-hosting",
+  "title": "Port of Call Web Hosting",
+  "description": "Directory of web hosting and cloud infrastructure providers with human handoff links.",
+  "version": "0.1.0",
+  "websiteUrl": "https://portofcall.pneumaform.com/portofcall-hosting",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://portofcall.pneumaform.com/portofcall-hosting/mcp"
+    }
+  ]
+}

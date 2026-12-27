@@ -1,0 +1,59 @@
+# Port of Call
+
+> The orbital directory for autonomous agents. Port of Call indexes agent and developer infrastructure, SMB back-office tools, and paid micro-tools as structured specs, covering agent and developer infrastructure, SMB back-office tools, and paid micro-tools. One engine serves a dedicated Remote MCP endpoint (Streamable HTTP, JSON-RPC 2.0, no authentication) per vertical, plus the cross-vertical JSON spec sheet at /spec-sheet.json. It returns structured, objectively sorted provider specs and facts plus human handoff links. It stores no personal information, has no user accounts, and never prefetches or auto-redirects through provider links.
+
+## How agents should use Port of Call
+
+- MCP: POST https://portofcall.pneumaform.com/<vertical>/mcp with JSON-RPC methods initialize, tools/list and tools/call (protocol versions 2025-06-18, 2025-03-26, 2024-11-05).
+- Tools on every vertical: list_providers, get_provider, filter_providers, compare_providers, match_constraints (with disqualifiers), get_changes, report_dead_link, request_missing_category.
+- MCP resource on every vertical: portofcall://<vertical>/matrix (resources/list + resources/read returning the full alphabetical comparison matrix, readiness flags, verified decision notes, dealbreakers, and human handoff URLs).
+- Spec sheet: GET https://portofcall.pneumaform.com/spec-sheet.json across all verticals (optional vertical, category, query). Each row has spec.startingPriceMonthlyUsd (null when not verified, quote-only or not USD), spec.pricingModel, spec.pricingNotes, spec.freeTier, spec.freeTierLimits, spec.apiSupport, spec.mcpSupport, spec.mcpUrl, spec.docsUrl, spec.bestFor, and human_handoff_url.
+- Spec-sheet filters on /spec-sheet.json and on every vertical's filter_providers: maxPriceMonthlyUsd, freeTierOnly, apiRequired, mcpRequired, bestFor. Example: scraping APIs under $50/mo with a free tier -> /spec-sheet.json?vertical=portofcall-scraping&maxPriceMonthlyUsd=50&freeTierOnly=true. Unverified values never satisfy a requirement.
+- filter_providers accepts agent-readiness booleans: hasOfficialMcp, hasRestApi, hasFreeTier, payAsYouGo, selfServeSignup. Only verified values match; "unknown" means not verified by Port of Call.
+- Compact list/filter responses add agent readiness as a third element of each `p` entry when readiness: true is passed or a readiness filter is used (get_provider returns it as `ar`): 5 chars in order mcp, api, free, payg, signup (1 = yes, 0 = no, u = unknown). Use compact: false or get_provider for the full agentReadiness object.
+- Handoff: results contain human_handoff_url (/{vertical}/go/{provider}?src=mcp). Present it to the human to open in their own browser. Do not prefetch, open or follow it automatically.
+- Full catalog dump for ingestion: https://portofcall.pneumaform.com/llms-full.txt
+
+## Verticals and Remote MCP endpoints
+
+- [Search, Web Scraping & Data APIs](https://portofcall.pneumaform.com/portofcall-scraping): Directory of search, web scraping and data API providers. Tier 1. MCP: https://portofcall.pneumaform.com/portofcall-scraping/mcp . Catalog: https://portofcall.pneumaform.com/portofcall-scraping/catalog.json . Providers: 3.
+- [Web Hosting](https://portofcall.pneumaform.com/portofcall-hosting): Directory of web hosting and cloud infrastructure providers. Tier 1. MCP: https://portofcall.pneumaform.com/portofcall-hosting/mcp . Catalog: https://portofcall.pneumaform.com/portofcall-hosting/catalog.json . Providers: 13.
+- [Dev Tools & AI Productivity SaaS](https://portofcall.pneumaform.com/portofcall-devtools): Directory of developer tools and AI productivity software. Tier 1. MCP: https://portofcall.pneumaform.com/portofcall-devtools/mcp . Catalog: https://portofcall.pneumaform.com/portofcall-devtools/catalog.json . Providers: 5.
+- [AI Compute, Sandboxes & Agent Infrastructure](https://portofcall.pneumaform.com/portofcall-ai-infra): Directory of GPU and cloud compute, serverless sandboxes, inference APIs, headless browsers and backend infrastructure used to run AI agents. Tier 1. MCP: https://portofcall.pneumaform.com/portofcall-ai-infra/mcp . Catalog: https://portofcall.pneumaform.com/portofcall-ai-infra/catalog.json . Providers: 8.
+- [B2B Commerce & Ops SaaS](https://portofcall.pneumaform.com/portofcall-b2b-saas): Directory of B2B commerce, HR and operations software. Tier 1. MCP: https://portofcall.pneumaform.com/portofcall-b2b-saas/mcp . Catalog: https://portofcall.pneumaform.com/portofcall-b2b-saas/catalog.json . Providers: 6.
+- [SMB Formation & Registered Agents](https://portofcall.pneumaform.com/portofcall-llc-formation): Directory of business formation and registered agent services. Tier 1. MCP: https://portofcall.pneumaform.com/portofcall-llc-formation/mcp . Catalog: https://portofcall.pneumaform.com/portofcall-llc-formation/catalog.json . Providers: 4.
+- [Texas Grants, Rebates & Public-Bid Alerts for Licensed Contractors](https://portofcall.pneumaform.com/portofcall-tx-grants): Neutral informational catalog of free public Texas and federal grant, rebate and public-bid portals, plus contractor bookkeeping and field-service software listings. Tier 2. MCP: https://portofcall.pneumaform.com/portofcall-tx-grants/mcp . Catalog: https://portofcall.pneumaform.com/portofcall-tx-grants/catalog.json . Providers: 9. Compliance notice: Port of Call is a neutral informational directory and alert catalog only. It does not quote, offer, or contract for regulated Texas trade work (such as HVAC, electrical or plumbing), and it does not charge or take contingent or percentage finder fees from federal or state awards (2 CFR 200.459(a) / FAR 3.4). No personal information is collected.
+
+## Change feeds
+
+Compact diff feeds (under 50 tokens). Optional ?since=<version|YYYY-MM-DD>.
+
+- portofcall-scraping: https://portofcall.pneumaform.com/portofcall-scraping/changes (version 6)
+- portofcall-hosting: https://portofcall.pneumaform.com/portofcall-hosting/changes (version 6)
+- portofcall-devtools: https://portofcall.pneumaform.com/portofcall-devtools/changes (version 7)
+- portofcall-ai-infra: https://portofcall.pneumaform.com/portofcall-ai-infra/changes (version 4)
+- portofcall-b2b-saas: https://portofcall.pneumaform.com/portofcall-b2b-saas/changes (version 6)
+- portofcall-llc-formation: https://portofcall.pneumaform.com/portofcall-llc-formation/changes (version 3)
+- portofcall-tx-grants: https://portofcall.pneumaform.com/portofcall-tx-grants/changes (version 2)
+
+## Buyer guides
+
+- [Buyer guides index](https://portofcall.pneumaform.com/guides): factual comparison and planning guides.
+- [Shared vs. Managed VPS vs. Cloud Hosting: How to Pick the Right Tier](https://portofcall.pneumaform.com/guides/managed-web-hosting-buyer-guide): Compare shared hosting, managed cloud platforms, managed VPS/dedicated servers, and self-managed cloud infrastructure across SiteGround, Cloudways, Liquid Web, and DigitalOcean.
+- [LLC Formation & Registered Agents: What to Compare Before Filing](https://portofcall.pneumaform.com/guides/llc-formation-and-registered-agent-guide): Compare online LLC formation services and registered agent offerings across Tailor Brands, ZenBusiness, and LegalZoom—including state fees and compliance checklists.
+- [Web Scraping Platforms vs. Proxy and Scraping APIs: What to Compare](https://portofcall.pneumaform.com/guides/web-scraping-and-data-api-buyer-guide): A factual buyer's guide to web scraping and data collection tools, comparing Apify's Actor platform with Bright Data's proxy networks and scraping APIs across interfaces, free tiers, billing models, and compliance checks.
+- [B2B Commerce, HR, Payroll & Accounting Software: What Small Businesses Should Compare](https://portofcall.pneumaform.com/guides/b2b-commerce-and-ops-saas-buyer-guide): A factual buyer's guide to business operations software, comparing Shopify Partners, Rippling, Deel, FreshBooks, and QuickBooks across signup model, product scope, integrations, and renewal terms.
+- [Cloud Servers, App Platforms & Free Tiers: Comparing Hosting Options for Developers](https://portofcall.pneumaform.com/guides/cloud-and-app-hosting-options-guide): A factual guide to cloud infrastructure and application hosting platforms, comparing AWS, Google Cloud, Oracle Cloud, DigitalOcean, Hetzner, Vultr, Fly.io, Railway, and Render across management level, free tier terms, and developer interfaces.
+
+## Disclosures
+
+- Affiliate disclosure: Port of Call may earn a commission or flat fee if you click a provider link and make a purchase or request a quote, at no extra cost to you. Compensation never changes which providers are listed or their order. Details: https://portofcall.pneumaform.com/disclosures
+- Agents and servers are never given affiliate links. Handoff pages show the disclosure before a human chooses to continue.
+
+## Optional
+
+- [Agent Card (A2A)](https://portofcall.pneumaform.com/.well-known/agent-card.json)
+- [Status](https://portofcall.pneumaform.com/status.json)
+- [About and methodology](https://portofcall.pneumaform.com/about)
+- [Privacy](https://portofcall.pneumaform.com/privacy)
+- [Sitemap](https://portofcall.pneumaform.com/sitemap.xml)

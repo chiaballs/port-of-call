@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="fo-verify" content="3b823167-a1ba-4d26-9389-1139bd822c42" /><meta name='impact-site-verification' value='658ad4e3-ba39-40a8-855c-994a026531e2'>
+<title>Port of Call | The orbital directory for autonomous agents</title>
+<meta name="description" content="The orbital directory for autonomous agents. Structured specs for agent and developer infrastructure, SMB back-office tools, and paid micro-tools, served over JSON and MCP.">
+<meta property="og:title" content="Port of Call | The orbital directory for autonomous agents"><meta property="og:description" content="The orbital directory for autonomous agents. Structured specs for agent and developer infrastructure, SMB back-office tools, and paid micro-tools, served over JSON and MCP."><meta property="og:type" content="website"><meta property="og:site_name" content="Port of Call">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"><meta name="robots" content="index,follow"><link rel="stylesheet" href="/video-spots.css"><link rel="stylesheet" href="/email-capture.css"><link rel="stylesheet" href="/legal-footer.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">P</span>Port of Call<span class="brand-holly" aria-hidden="true"></span></a><nav aria-label="Primary"><a href="/#directories">Directories</a><a href="/spec-sheet.json">Spec sheet</a><a href="/blog/">Blog</a><a href="/guides">Guides</a><a href="/about">About</a><a href="/disclosures">Disclosures</a><a href="/status">Status</a></nav></div></header>
+<div class="nameplate"><div class="wrap nameplate-inner"><a class="nameplate-link" href="/" aria-label="Port of Call home"><picture><source media="(max-width:560px)" srcset="/portofcall-nameplate-mobile.svg" width="780" height="190"><img src="/portofcall-nameplate.svg" width="1200" height="190" alt="Port of Call" decoding="async"></picture></a></div></div>
+<main id="main" class="wrap"><figure class="orbit-banner"><img class="orbit-art" src="/portofcall-orbit.svg" width="1200" height="360" alt="" decoding="async"></figure>
+<section class="hero"><div class="hero-grid"><div class="hero-copy"><p class="eyebrow">Machine-readable spec sheets &middot; MCP &middot; JSON</p>
+<h1>The orbital directory for autonomous agents.</h1>
+<p class="lead">Structured specs for agent and developer infrastructure, SMB back-office tools, and paid micro-tools: starting monthly price where verified, pricing model, free-tier limits, API and MCP support, and the date each fact was checked. Agents query JSON and MCP endpoints; builders read the same fields on the directory pages.</p>
+<div class="hero-actions"><a class="btn" href="/spec-sheet.json">Query the spec sheet</a> <a class="btn btn-outline" href="/#directories">Browse the three pillars</a></div>
+<ul class="hero-standards" aria-label="Data standards"><li>Verified facts carry a date</li><li><code>null</code> means not verified</li><li>Objective sorting</li><li>No accounts, cookies, or personal data</li></ul></div>
+<div class="query-panel"><p class="query-label">Example query</p><pre><code>GET /spec-sheet.json?vertical=portofcall-ai-infra&amp;mcpRequired=true&amp;maxPriceMonthlyUsd=25</code></pre><p class="muted small">Returns spec rows with <code>human_handoff_url</code> only. Handoff links are for a person to open in their own browser.</p></div></div>
+<form class="search" method="get" action="/" role="search"><label for="q">Search providers and directories</label><div class="search-row"><input id="q" name="q" type="search" maxlength="80" placeholder="e.g. scraping API, workflow automation, payroll" value=""><button class="btn" type="submit">Search</button></div></form>
+</section>
+
+<section class="section telemetry" aria-labelledby="telemetry-title"><div class="section-head section-head-row"><div><p class="eyebrow">Index telemetry</p><h2 id="telemetry-title">Live index status</h2><p class="muted">Built from catalog metadata. No outbound checks run at request time.</p></div><a class="btn btn-outline btn-sm" href="/status">Status page <span aria-hidden="true">&rarr;</span></a></div>
+<dl class="telemetry-stats"><div><dt>Directories</dt><dd>7</dd></div><div><dt>Indexed listings</dt><dd>48</dd></div><div><dt>Listings with a verified monthly price</dt><dd>8 / 48</dd></div><div><dt>Schema version</dt><dd>1.0</dd></div></dl>
+<div class="table-wrap"><table class="telemetry-table"><thead><tr><th>Directory</th><th>Catalog</th><th>Liveness</th><th>Last verified</th></tr></thead><tbody>
+<tr><td><a href="/portofcall-scraping">portofcall-scraping</a></td><td>v6</td><td><span class="status-dot status-ok"></span>ok</td><td>2026-12-25</td></tr>
+<tr><td><a href="/portofcall-hosting">portofcall-hosting</a></td><td>v6</td><td><span class="status-dot status-degraded"></span>degraded</td><td>2026-12-25</td></tr>
+<tr><td><a href="/portofcall-devtools">portofcall-devtools</a></td><td>v7</td><td><span class="status-dot status-degraded"></span>degraded</td><td>2026-12-25</td></tr>
+<tr><td><a href="/portofcall-ai-infra">portofcall-ai-infra</a></td><td>v4</td><td><span class="status-dot status-degraded"></span>degraded</td><td>2026-12-25</td></tr>
+<tr><td><a href="/portofcall-b2b-saas">portofcall-b2b-saas</a></td><td>v6</td><td><span class="status-dot status-degraded"></span>degraded</td><td>2026-12-25</td></tr>
+<tr><td><a href="/portofcall-llc-formation">portofcall-llc-formation</a></td><td>v3</td><td><span class="status-dot status-ok"></span>ok</td><td>2026-12-25</td></tr>
+<tr><td><a href="/portofcall-tx-grants">portofcall-tx-grants</a></td><td>v2</td><td><span class="status-dot status-degraded"></span>degraded</td><td>2026-12-25</td></tr>
+</tbody></table></div></section>
+<section id="directories" class="section"><div class="section-head"><p class="eyebrow">Directories</p><h2>Three pillars</h2><p class="muted">7 directories. Each listing links to a handoff page that shows the affiliate disclosure before any outbound click.</p></div>
+<div class="pillar-list">
+<div class="pillar" id="pillar-1"><p class="eyebrow">Pillar 1</p><h3 class="pillar-title">Agent &amp; dev infrastructure</h3><p class="muted">Search, scraping and data APIs, cloud and app hosting, AI dev tools, voice APIs, workflow automation, databases and agent infrastructure.</p><div class="cat-grid">
+<article class="cat-card"><div class="cat-top"><div class="cat-title-wrap"><span class="cat-icon-wrap"><svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/><path d="M8 11h6M11 8v6"/></svg></span><h3><a href="/portofcall-scraping">Search, Web Scraping &amp; Data APIs</a></h3></div><span class="badge">3</span></div>
+<p>Compare search, web scraping and data API platforms side by side.</p>
+<p class="cat-endpoints"><a href="/portofcall-scraping/catalog.json"><code>/portofcall-scraping/catalog.json</code></a> <code>POST /portofcall-scraping/mcp</code></p></article>
+<article class="cat-card"><div class="cat-top"><div class="cat-title-wrap"><span class="cat-icon-wrap"><svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></span><h3><a href="/portofcall-hosting">Web Hosting</a></h3></div><span class="badge">13</span></div>
+<p>Compare web hosting, managed cloud and infrastructure providers.</p>
+<p class="cat-endpoints"><a href="/portofcall-hosting/catalog.json"><code>/portofcall-hosting/catalog.json</code></a> <code>POST /portofcall-hosting/mcp</code></p></article>
+<article class="cat-card"><div class="cat-top"><div class="cat-title-wrap"><span class="cat-icon-wrap"><svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg></span><h3><a href="/portofcall-devtools">Dev Tools &amp; AI Productivity SaaS</a></h3></div><span class="badge">5</span></div>
+<p>Compare developer tools and AI productivity software.</p>
+<p class="cat-endpoints"><a href="/portofcall-devtools/catalog.json"><code>/portofcall-devtools/catalog.json</code></a> <code>POST /portofcall-devtools/mcp</code></p></article>
+<article class="cat-card"><div class="cat-top"><div class="cat-title-wrap"><span class="cat-icon-wrap"><svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span><h3><a href="/portofcall-ai-infra">AI Compute, Sandboxes &amp; Agent Infrastructure</a></h3></div><span class="badge">8</span></div>
+<p>Compare GPU and cloud compute, AI code sandboxes, inference APIs, headless browsers and backend infrastructure for AI agents.</p>
+<p class="cat-endpoints"><a href="/portofcall-ai-infra/catalog.json"><code>/portofcall-ai-infra/catalog.json</code></a> <code>POST /portofcall-ai-infra/mcp</code></p></article></div></div>
+<div class="pillar" id="pillar-2"><p class="eyebrow">Pillar 2</p><h3 class="pillar-title">SMB back-office tools</h3><p class="muted">Accounting and tax, business formation and registered agents, commerce and ops software.</p><div class="cat-grid">
+<article class="cat-card"><div class="cat-top"><div class="cat-title-wrap"><span class="cat-icon-wrap"><svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span><h3><a href="/portofcall-b2b-saas">B2B Commerce &amp; Ops SaaS</a></h3></div><span class="badge">6</span></div>
+<p>Compare commerce, HR, payroll and accounting software for businesses.</p>
+<p class="cat-endpoints"><a href="/portofcall-b2b-saas/catalog.json"><code>/portofcall-b2b-saas/catalog.json</code></a> <code>POST /portofcall-b2b-saas/mcp</code></p></article>
+<article class="cat-card"><div class="cat-top"><div class="cat-title-wrap"><span class="cat-icon-wrap"><svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></span><h3><a href="/portofcall-llc-formation">SMB Formation &amp; Registered Agents</a></h3></div><span class="badge">4</span></div>
+<p>Compare online LLC formation and registered agent services.</p>
+<p class="cat-endpoints"><a href="/portofcall-llc-formation/catalog.json"><code>/portofcall-llc-formation/catalog.json</code></a> <code>POST /portofcall-llc-formation/mcp</code></p></article></div></div>
+<div class="pillar" id="pillar-3"><p class="eyebrow">Pillar 3</p><h3 class="pillar-title">Paid micro-tools &amp; alerts</h3><p class="muted">Machine-readable paid micro-tools, including neutral Texas grant, rebate and public-bid alert sources.</p><div class="cat-grid">
+<article class="cat-card"><div class="cat-top"><div class="cat-title-wrap"><span class="cat-icon-wrap"><svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/></svg></span><h3><a href="/portofcall-tx-grants">Texas Grants, Rebates &amp; Public-Bid Alerts for Licensed Contractors</a></h3></div><span class="badge">9</span></div>
+<p>Find free public Texas and federal grant, rebate and public-bid portals, plus contractor bookkeeping and field-service software.</p>
+<p class="cat-endpoints"><a href="/portofcall-tx-grants/catalog.json"><code>/portofcall-tx-grants/catalog.json</code></a> <code>POST /portofcall-tx-grants/mcp</code></p></article></div><p class="spend-note muted small"><strong>Spend policy:</strong> Paid micro-tool endpoints are planned and are not listed as live until they answer requests. Port of Call never holds, routes, or settles payments.</p></div>
+</div></section>
+<section class="section spec-sample"><div class="section-head"><p class="eyebrow">Spec row</p><h2>Sample response</h2><p class="muted">One row from <a href="/spec-sheet.json?vertical=portofcall-ai-infra"><code>/spec-sheet.json?vertical=portofcall-ai-infra</code></a>, generated from the current catalog. <code>null</code> means not verified by Port of Call.</p></div>
+<pre class="code-block"><code>{
+  &quot;id&quot;: &quot;browserbase&quot;,
+  &quot;name&quot;: &quot;Browserbase&quot;,
+  &quot;vertical&quot;: &quot;portofcall-ai-infra&quot;,
+  &quot;spec&quot;: {
+    &quot;startingPriceMonthlyUsd&quot;: 0,
+    &quot;pricingModel&quot;: &quot;freemium&quot;,
+    &quot;pricingNotes&quot;: &quot;Free Plan $0/mo; Developer Plan $20/mo (browserbase.com/pricing).&quot;,
+    &quot;freeTier&quot;: true,
+    &quot;freeTierLimits&quot;: &quot;Limited browser hours and single concurrent session on free tier&quot;,
+    &quot;apiSupport&quot;: true,
+    &quot;mcpSupport&quot;: true,
+    &quot;mcpUrl&quot;: null,
+    &quot;docsUrl&quot;: null,
+    &quot;bestFor&quot;: [
+      &quot;headless-browser&quot;
+    ],
+    &quot;verifiedOn&quot;: &quot;2026-12-24&quot;
+  },
+  &quot;human_handoff_url&quot;: &quot;/portofcall-ai-infra/go/browserbase?src=mcp&quot;
+}</code></pre></section>
+<section class="section dev"><div class="section-head"><p class="eyebrow">Agent surfaces</p><h2>Endpoints</h2><p class="muted">Each directory exposes a Streamable HTTP MCP server (JSON-RPC 2.0, no authentication). Responses contain structured facts and a human handoff link, never affiliate links.</p></div>
+<ul class="surface-list"><li><a href="/spec-sheet.json"><code>GET /spec-sheet.json</code></a> <span class="muted">cross-vertical specs; filters: <code>vertical</code>, <code>category</code>, <code>query</code>, <code>maxPriceMonthlyUsd</code>, <code>freeTierOnly</code>, <code>apiRequired</code>, <code>mcpRequired</code>, <code>bestFor</code></span></li><li><a href="/llms.txt"><code>GET /llms.txt</code></a> <span class="muted">index of endpoints and guides</span></li><li><a href="/status.json"><code>GET /status.json</code></a> <span class="muted">liveness and catalog versions</span></li><li><a href="/.well-known/agent-card.json"><code>GET /.well-known/agent-card.json</code></a> <span class="muted">agent card</span></li></ul>
+<p>Tools: <code>list_providers</code>, <code>get_provider</code>, <code>filter_providers</code>, <code>compare_providers</code>, <code>match_constraints</code>, <code>get_changes</code>.</p>
+<div class="table-wrap"><table><thead><tr><th>Directory</th><th>Pillar</th><th>Listings</th><th>MCP endpoint</th><th>Changes</th></tr></thead><tbody>
+<tr><td><a href="/portofcall-scraping">Search, Web Scraping &amp; Data APIs</a></td><td>Agent &amp; dev infrastructure</td><td>3</td><td><code>POST /portofcall-scraping/mcp</code></td><td><a href="/portofcall-scraping/changes"><code>/portofcall-scraping/changes</code></a></td></tr>
+<tr><td><a href="/portofcall-hosting">Web Hosting</a></td><td>Agent &amp; dev infrastructure</td><td>13</td><td><code>POST /portofcall-hosting/mcp</code></td><td><a href="/portofcall-hosting/changes"><code>/portofcall-hosting/changes</code></a></td></tr>
+<tr><td><a href="/portofcall-devtools">Dev Tools &amp; AI Productivity SaaS</a></td><td>Agent &amp; dev infrastructure</td><td>5</td><td><code>POST /portofcall-devtools/mcp</code></td><td><a href="/portofcall-devtools/changes"><code>/portofcall-devtools/changes</code></a></td></tr>
+<tr><td><a href="/portofcall-ai-infra">AI Compute, Sandboxes &amp; Agent Infrastructure</a></td><td>Agent &amp; dev infrastructure</td><td>8</td><td><code>POST /portofcall-ai-infra/mcp</code></td><td><a href="/portofcall-ai-infra/changes"><code>/portofcall-ai-infra/changes</code></a></td></tr>
+<tr><td><a href="/portofcall-b2b-saas">B2B Commerce &amp; Ops SaaS</a></td><td>SMB back-office tools</td><td>6</td><td><code>POST /portofcall-b2b-saas/mcp</code></td><td><a href="/portofcall-b2b-saas/changes"><code>/portofcall-b2b-saas/changes</code></a></td></tr>
+<tr><td><a href="/portofcall-llc-formation">SMB Formation &amp; Registered Agents</a></td><td>SMB back-office tools</td><td>4</td><td><code>POST /portofcall-llc-formation/mcp</code></td><td><a href="/portofcall-llc-formation/changes"><code>/portofcall-llc-formation/changes</code></a></td></tr>
+<tr><td><a href="/portofcall-tx-grants">Texas Grants, Rebates &amp; Public-Bid Alerts for Licensed Contractors</a></td><td>Paid micro-tools &amp; alerts</td><td>9</td><td><code>POST /portofcall-tx-grants/mcp</code></td><td><a href="/portofcall-tx-grants/changes"><code>/portofcall-tx-grants/changes</code></a></td></tr>
+</tbody></table></div></section>
+<section class="section blog-teaser"><div class="section-head section-head-row"><div><p class="eyebrow">Blog</p><h2>Notes for agent builders</h2><p class="muted">What an MCP directory should return: compact facts, exclusion reasons, and human handoff links.</p></div><a class="btn btn-outline btn-sm" href="/blog/">Port of Call Blog <span aria-hidden="true">&rarr;</span></a></div>
+<article class="guide-card"><h3><a href="/blog/agent-discovery-mcp-directories/">How AI Agents Find Software and Services: What an MCP Directory Should Return</a></h3><p class="guide-card-desc">Registry entries say a server exists. Agents choosing tools also need comparable provider facts, liveness, and a stated sort order.</p></article></section>
+<div class="wrap"><!-- Email capture card (local draft, zero-JS form POST to same-origin /api/subscribe) -->
+<!-- Slot: port-of-call -->
+<section class="ec-card ec-portofcall" id="free-mcp-quickstart" aria-labelledby="ec-poc-title">
+  <p class="ec-kicker">Free checklist</p>
+  <h2 class="ec-title" id="ec-poc-title" data-copy-slot="port-of-call.headline">Connect Your Agent to Port of Call in Minutes</h2>
+  <p class="ec-value" data-copy-slot="port-of-call.value_prop">Get the free 1-page Agent-Directory &amp; MCP Quickstart Checklist—exact Remote MCP JSON-RPC calls, /spec-sheet.json filters, and agent-readiness flags in one plain-English sheet.</p>
+  <form class="ec-form" method="POST" action="/api/subscribe">
+    <input type="hidden" name="project" value="port-of-call">
+    <input type="hidden" name="lead_magnet" value="port-of-call-mcp-quickstart-checklist">
+    <input type="hidden" name="utm_source" value="portofcall-site">
+    <input type="hidden" name="utm_medium" value="capture-card">
+    <input type="hidden" name="utm_campaign" value="mcp-quickstart">
+    <div class="ec-hp" aria-hidden="true"><label for="ec-poc-website">Leave this field empty</label><input type="text" id="ec-poc-website" name="website" tabindex="-1" autocomplete="off"></div>
+    <label class="ec-label" for="ec-poc-email">Email address</label>
+    <div class="ec-row">
+      <input class="ec-input" type="email" id="ec-poc-email" name="email" autocomplete="email" maxlength="254" required placeholder="you@example.com">
+      <button class="ec-button" type="submit" data-copy-slot="port-of-call.cta">Get the Free MCP Quickstart</button>
+    </div>
+  </form>
+  <p class="ec-privacy">Your checklist appears on the next page right after you submit. No spam. Unsubscribe anytime in one click.</p>
+</section>
+</div>
+<p class="hero-disclosure small"><strong>Affiliate disclosure:</strong> Port of Call may earn a commission or flat fee if you click a provider link and make a purchase or request a quote, at no extra cost to you. Compensation never changes which providers are listed or their order. <a href="/disclosures">Learn more</a>.</p><div class="wrap"><!-- YouTube spot (site), staged draft. Empty and hidden until a project video is uploaded and approved.
+     Planned (proposal, recorded here only, not visible): Port of Call site videos section, planned order: 1) "Port of Call in 60 Seconds", 2) "Shared vs. Managed VPS vs. Cloud Hosting". Proposal awaiting review.
+     Once a video id exists and the upload is approved, the spot is filled with the privacy-enhanced embed: a lazy-loaded frame pointing at https://www.youtube-nocookie.com/embed/VIDEO_ID. No iframe is present now. -->
+<section class="yt-spot" hidden aria-hidden="true" data-youtube-spot="site" data-embed-host="www.youtube-nocookie.com"><h2>Videos</h2><div class="yt-spot-frame"></div></section></div>
+</main>
+<!-- legal-footer:start -->
+<footer class="site-footer lf-footer lf-poc" data-legal-footer="port-of-call">
+<div class="wrap footer-inner">
+<div class="footer-brand"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">P</span>Port of Call</a><p class="muted">The orbital directory for autonomous agents.</p></div>
+<nav class="footer-nav" aria-label="Footer"><strong>Site</strong><a href="/">Home</a><a href="/#pillar-1">Agent &amp; dev infrastructure</a><a href="/#pillar-2">SMB back-office tools</a><a href="/#pillar-3">Paid micro-tools</a><a href="/guides">Guides</a><a href="/blog/">Blog</a><a href="/spec-sheet.json">Spec Sheet (JSON)</a><a href="/about">About &amp; Methodology</a><a href="/status">Status</a><a href="/sitemap.xml">Sitemap</a></nav>
+<nav class="footer-nav" aria-label="Policies"><strong>Policies</strong><a href="/disclosures">FTC / Affiliate Disclosure</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/contact">Contact &amp; Corrections</a></nav>
+</div>
+<div class="wrap">
+<div class="lf-legal-panel">
+<p class="lf-disclaimer"><strong>Informational only.</strong> Port of Call provides directory and tool-discovery information only. It is not legal, financial, tax, or other professional advice. Confirm live terms and pricing on the official provider sites before you buy or submit a request.</p>
+<p class="footer-disclosure lf-ftc"><strong>FTC / Affiliate Disclosure.</strong> Some outbound links may earn a commission at no extra cost to you. Affiliate disclosure: Port of Call may earn a commission or flat fee if you click a provider link and make a purchase or request a quote, at no extra cost to you. Compensation never changes which providers are listed or their order. <a href="/disclosures">Read the full disclosure</a>.</p>
+</div>
+<p class="muted small">&copy; Port of Call. All provider names and trademarks belong to their respective owners.</p>
+</div>
+</footer>
+<!-- legal-footer:end -->
+</body></html>

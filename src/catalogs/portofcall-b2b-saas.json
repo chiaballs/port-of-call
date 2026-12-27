@@ -1,0 +1,352 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "portofcall-b2b-saas",
+  "name": "B2B Commerce & Ops SaaS",
+  "tier": 1,
+  "description": "Directory of B2B commerce, HR and operations software.",
+  "version": 6,
+  "updated": "2026-12-25",
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-19",
+      "code": "init",
+      "summary": "init"
+    },
+    {
+      "version": 2,
+      "date": "2026-12-19",
+      "code": "network_only",
+      "summary": "network-only"
+    },
+    {
+      "version": 3,
+      "date": "2026-12-19",
+      "code": "providers_added",
+      "summary": "added"
+    },
+    {
+      "version": 4,
+      "date": "2026-12-21",
+      "code": "decision_data",
+      "summary": "add b2b-saas decision data"
+    },
+    {
+      "version": 5,
+      "date": "2026-12-24",
+      "code": "provider_added",
+      "summary": "quaderno added"
+    },
+    {
+      "version": 6,
+      "date": "2026-12-25",
+      "code": "liveness_change",
+      "summary": "2 liveness -> degraded"
+    }
+  ],
+  "insuranceDirectory": false,
+  "providers": [
+    {
+      "id": "shopify-partners",
+      "name": "Shopify Partners",
+      "summary": "Shopify's partner program for developers, designers and agencies building on Shopify.",
+      "category": "commerce-platform",
+      "interfaceType": "web_clickout",
+      "network": "flexoffers",
+      "networkEvidenceUrl": "https://www.flexoffers.com/affiliate-programs/shopify-affiliate-program/",
+      "networkCheckedOn": "2026-12-19",
+      "destinationUrl": "https://www.shopify.com/partners",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Free partner account with unlimited non-production development stores.",
+        "Official Shopify Dev MCP, GraphQL/REST APIs, webhooks, and Shopify CLI.",
+        "Self-serve partner registration."
+      ],
+      "factsNote": "Verified from official Shopify Partners docs on 2026-12-21.",
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": true,
+        "payAsYouGo": false,
+        "selfServeSignup": true,
+        "hasWebhooks": "yes",
+        "hasCli": "yes",
+        "hasSdk": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "freeTierLimits": "Free partner account and unlimited non-production development stores.",
+        "coverage": "Global",
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Official Shopify Partners and developer documentation."
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "rippling",
+      "name": "Rippling",
+      "summary": "Workforce management platform combining HR, payroll, IT and finance tools.",
+      "category": "hr-ops",
+      "interfaceType": "web_clickout",
+      "network": "partnerstack",
+      "networkEvidenceUrl": "https://market.partnerstack.com/program/rippling",
+      "networkCheckedOn": "2026-12-19",
+      "destinationUrl": "https://www.rippling.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Sales-led demo and custom quote required before onboarding.",
+        "Modular HR, payroll, IT device management, and finance platform with REST API and webhooks.",
+        "SOC 2 and GDPR compliant."
+      ],
+      "factsNote": "Verified from official Rippling public docs on 2026-12-21.",
+      "agentReadiness": {
+        "hasOfficialMcp": "unknown",
+        "hasRestApi": true,
+        "hasFreeTier": false,
+        "payAsYouGo": false,
+        "selfServeSignup": false,
+        "lastVerified": "2026-12-21",
+        "hasWebhooks": "yes",
+        "soc2": "yes",
+        "gdpr": "yes"
+      },
+      "decision": {
+        "signupFriction": "sales_or_demo_required",
+        "contractTerms": {
+          "minTerm": "Custom / annual agreement"
+        },
+        "coverage": "US and global workforce modules",
+        "fallbackFor": [
+          {
+            "id": "deel",
+            "reasonCode": "unified_hr_it_payroll_alternative"
+          }
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Official Rippling product and security documentation.",
+        "dealbreakers": [
+          "Sales-led onboarding and demo required; no self-serve public signup or transparent self-checkout.",
+          "Modular pricing scales per employee per month across HR, IT, and Finance add-ons."
+        ]
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "deel",
+      "name": "Deel",
+      "summary": "Global payroll, employer-of-record and contractor management platform.",
+      "category": "hr-ops",
+      "interfaceType": "web_clickout",
+      "network": "partnerstack",
+      "networkEvidenceUrl": "https://www.deel.com/partner/affiliates/",
+      "networkCheckedOn": "2026-12-19",
+      "destinationUrl": "https://www.deel.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Employer-of-record (EOR), global payroll, and international contractor management.",
+        "REST API, sandbox environment, and webhooks for HR and payroll integrations.",
+        "SOC 2 and GDPR compliant; EOR and payroll onboarding typically starts via sales demo."
+      ],
+      "factsNote": "Verified from official Deel developer and security docs on 2026-12-21.",
+      "agentReadiness": {
+        "hasOfficialMcp": "unknown",
+        "hasRestApi": true,
+        "hasFreeTier": false,
+        "payAsYouGo": false,
+        "selfServeSignup": false,
+        "lastVerified": "2026-12-21",
+        "hasWebhooks": "yes",
+        "soc2": "yes",
+        "gdpr": "yes"
+      },
+      "decision": {
+        "signupFriction": "sales_or_demo_required",
+        "contractTerms": {
+          "minTerm": "Monthly per contractor or EOR agreement"
+        },
+        "coverage": "150+ countries for contractor and EOR workflows",
+        "fallbackFor": [
+          {
+            "id": "rippling",
+            "reasonCode": "global_eor_contractor_alternative"
+          }
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Official Deel developer and security pages (deel.com/security/).",
+        "dealbreakers": [
+          "Employer of Record (EOR) and global payroll onboarding require sales engagement and entity compliance checks.",
+          "Per-contractor and per-EOR-employee pricing scales with headcount and country."
+        ]
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "freshbooks",
+      "name": "FreshBooks",
+      "summary": "Cloud accounting and invoicing software for small businesses and freelancers.",
+      "category": "accounting_invoicing_tax",
+      "interfaceType": "web_clickout",
+      "network": "partnerstack",
+      "networkEvidenceUrl": "https://market.partnerstack.com/program/freshbooks",
+      "networkCheckedOn": "2026-12-19",
+      "destinationUrl": "https://www.freshbooks.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Self-serve cloud accounting and invoicing for freelancers and small businesses.",
+        "REST API and webhooks (Callbacks API) for invoicing and expense automation.",
+        "Introductory promotional discounts renew at standard subscription rates."
+      ],
+      "factsNote": "Verified from official FreshBooks docs on 2026-12-21.",
+      "agentReadiness": {
+        "hasOfficialMcp": "unknown",
+        "hasRestApi": true,
+        "hasFreeTier": false,
+        "payAsYouGo": false,
+        "selfServeSignup": true,
+        "lastVerified": "2026-12-21",
+        "hasWebhooks": "yes"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "yes",
+          "minTerm": "Monthly or annual"
+        },
+        "coverage": "US, Canada, UK, and international invoicing",
+        "fallbackFor": [
+          {
+            "id": "quickbooks",
+            "reasonCode": "freelancer_invoicing_alternative"
+          }
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Official FreshBooks API and plan documentation.",
+        "dealbreakers": [
+          "Entry plans cap the number of active billable clients and charge extra per team member.",
+          "Promotional introductory discounts renew at standard rates."
+        ]
+      },
+      "liveness": "degraded",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "quickbooks",
+      "name": "QuickBooks",
+      "summary": "Accounting software from Intuit for small businesses.",
+      "category": "accounting_invoicing_tax",
+      "interfaceType": "web_clickout",
+      "network": "partnerstack",
+      "networkEvidenceUrl": "https://market.partnerstack.com/program/quickbooks",
+      "networkCheckedOn": "2026-12-19",
+      "destinationUrl": "https://quickbooks.intuit.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Self-serve small-business accounting with REST API, webhooks, and official SDKs.",
+        "Introductory promotional discounts renew at standard subscription rates.",
+        "Widely supported by US bookkeepers and tax workflows."
+      ],
+      "factsNote": "Verified from official Intuit QuickBooks docs on 2026-12-21.",
+      "agentReadiness": {
+        "hasOfficialMcp": "unknown",
+        "hasRestApi": true,
+        "hasFreeTier": false,
+        "payAsYouGo": false,
+        "selfServeSignup": true,
+        "lastVerified": "2026-12-21",
+        "hasWebhooks": "yes",
+        "hasSdk": "yes"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "yes",
+          "minTerm": "Monthly"
+        },
+        "coverage": "US and regional editions",
+        "fallbackFor": [
+          {
+            "id": "freshbooks",
+            "reasonCode": "full_double_entry_accounting_alternative"
+          }
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Official Intuit QuickBooks developer and product docs.",
+        "dealbreakers": [
+          "Introductory promo discounts revert to standard monthly rates after the promotional window.",
+          "Payroll, time tracking, and live bookkeeping are separate paid add-ons."
+        ]
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "quaderno",
+      "name": "Quaderno",
+      "summary": "Sales tax, VAT and GST calculation and tax-compliant invoicing for online businesses.",
+      "category": "accounting_invoicing_tax",
+      "interfaceType": "web_clickout",
+      "network": null,
+      "networkEvidenceUrl": null,
+      "networkCheckedOn": null,
+      "destinationUrl": "https://www.quaderno.io/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Calculates sales tax, VAT and GST by jurisdiction and sends tax-compliant invoices.",
+        "REST API documented at developers.quaderno.io.",
+        "Plans are tiered by monthly transaction volume; enterprise pricing is tailored."
+      ],
+      "factsNote": "Verified from quaderno.io pricing and developers.quaderno.io API reference on 2026-12-24. Unmonetized listing: Port of Call earns no referral fee from this listing.",
+      "agentReadiness": {
+        "hasOfficialMcp": "unknown",
+        "hasRestApi": true,
+        "hasFreeTier": "unknown",
+        "payAsYouGo": "unknown",
+        "selfServeSignup": "unknown",
+        "lastVerified": "2026-12-24"
+      },
+      "liveness": "ok",
+      "decision": {
+        "signupFriction": "unknown",
+        "verifiedOn": "2026-12-24",
+        "sourceNote": "quaderno.io pricing and developers.quaderno.io API reference."
+      },
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    }
+  ],
+  "lastVerified": "2026-12-25T15:31:13.677Z",
+  "liveness": "degraded"
+}

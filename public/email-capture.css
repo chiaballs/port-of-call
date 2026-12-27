@@ -1,0 +1,46 @@
+/* Reusable zero-JS email capture widget styles. All corners softened (Rule 6). */
+.ec-card{box-sizing:border-box;margin:1.6rem 0;padding:1.4rem 1.5rem;border-radius:16px;line-height:1.55}
+.ec-card *,.ec-card *::before,.ec-card *::after{box-sizing:border-box}
+.ec-kicker{display:inline-block;margin:0 0 .5rem;padding:.18rem .7rem;border-radius:999px;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.ec-title{margin:.1rem 0 .45rem;font-size:1.45rem;line-height:1.25}
+.ec-value{margin:.2rem 0 1rem;max-width:68ch}
+.ec-form{display:block;margin:0;padding:0;background:transparent;border:0;border-radius:14px}
+.ec-label{display:block;margin:0 0 .35rem;font-size:.9rem;font-weight:650}
+.ec-row{display:flex;flex-wrap:wrap;gap:.6rem}
+.ec-input{flex:1 1 240px;min-width:0;padding:.7rem .9rem;border-radius:12px;font:inherit}
+.ec-button{flex:0 0 auto;padding:.7rem 1.15rem;border-radius:12px;font:inherit;font-weight:700;cursor:pointer}
+.ec-input:focus-visible,.ec-button:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.ec-privacy{margin:.8rem 0 0;font-size:.86rem}
+.ec-note{margin:.8rem 0 0;padding:.6rem .85rem;border-radius:12px;font-size:.84rem}
+.ec-hp{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
+@media (max-width:520px){.ec-button{width:100%}}
+
+/* Specform 3D: light cream, Fraunces headings, Inter body */
+.ec-specform{background:#fffdf9;border:1px solid #e3e6ee;color:#141a24;font-family:"Inter",system-ui,sans-serif;box-shadow:0 1px 3px rgba(20,26,36,.05)}
+.ec-specform .ec-kicker{background:#e8ecf6;color:#173a9e}
+.ec-specform .ec-title{font-family:"Fraunces",Georgia,serif;font-weight:600;color:#141a24}
+.ec-specform .ec-value{color:#3b4556}
+.ec-specform .ec-input{background:#fff;border:1px solid #b9c1d1;color:#141a24}
+.ec-specform .ec-button{background:#1f4fd1;border:1px solid #1f4fd1;color:#fff}
+.ec-specform .ec-privacy{color:#4d5768}
+.ec-specform .ec-note{background:#fffaf0;border:1px solid #ecd6a4;color:#4a4332}
+
+/* Port of Call: dark orbital obsidian, cyan lines, amber action */
+.ec-portofcall{background:#0f141c;border:1px solid #2f4557;color:#e6f1f7}
+.ec-portofcall .ec-kicker{background:#0d2a36;color:#7df3ff;border:1px solid #1f4a5c}
+.ec-portofcall .ec-title{color:#e6f1f7}
+.ec-portofcall .ec-value{color:#b8c7d3}
+.ec-portofcall .ec-label{color:#e6f1f7}
+.ec-portofcall .ec-input{background:#05070c;border:1px solid #2f4557;color:#e6f1f7}
+.ec-portofcall .ec-input::placeholder{color:#8b9bab}
+.ec-portofcall .ec-button{background:#d9a323;border:1px solid #d9a323;color:#0b0e12}
+.ec-portofcall .ec-privacy{color:#a9bccb}
+
+/* Ready Prompts: warm paper, softened cards */
+.ec-readyprompts{background:#fffdf9;border:1px solid #ddd6c8;color:#1b1f24}
+.ec-readyprompts .ec-kicker{background:#f6e8d6;color:#7a3e12}
+.ec-readyprompts .ec-title{font-family:Georgia,"Times New Roman",serif;color:#1b1f24}
+.ec-readyprompts .ec-value{color:#3f3d38}
+.ec-readyprompts .ec-input{background:#fff;border:1px solid #c9bfae;color:#1b1f24}
+.ec-readyprompts .ec-button{background:#8a4513;border:1px solid #8a4513;color:#fff}
+.ec-readyprompts .ec-privacy{color:#5d5a52}

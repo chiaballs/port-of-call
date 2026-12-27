@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /*/go/
+
+Sitemap: /sitemap.xml
+
+# LLM-friendly index: /llms.txt

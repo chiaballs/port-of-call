@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Port of Call">
+<defs>
+<linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b111b"/><stop offset="1" stop-color="#05070c"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity=".15"/><stop offset=".5" stop-color="#7df3ff" stop-opacity=".95"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".15"/></linearGradient>
+<linearGradient id="letters" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8fbff"/><stop offset=".5" stop-color="#5fe6ff"/><stop offset="1" stop-color="#1fb6d6"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#22d3ee" stroke-opacity=".10" stroke-width="1"/></pattern>
+<filter id="glow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="2" y="2" width="1196" height="186" rx="16" fill="url(#plate)" stroke="#1d3a4a" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="186" rx="16" fill="url(#grid)"/>
+<rect x="12" y="12" width="1176" height="166" rx="12" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<!-- orbital ring behind the wordmark -->
+<g fill="none" stroke="#22d3ee" stroke-opacity=".35">
+<ellipse cx="600" cy="98" rx="520" ry="62"/>
+<ellipse cx="600" cy="98" rx="470" ry="46" stroke-dasharray="8 10"/>
+</g>
+<g fill="#d9a323" opacity=".9"><circle cx="80" cy="98" r="4"/><circle cx="1120" cy="98" r="4"/></g>
+<text x="608" y="126" text-anchor="middle" font-family="'Arial Narrow','Roboto Condensed','Liberation Sans Narrow','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="118" letter-spacing="16" fill="url(#letters)" stroke="#0a3a4a" stroke-width="1.5" filter="url(#glow)">PORT OF CALL</text>
+<g stroke="#38e8ff" stroke-opacity=".8" stroke-width="2"><path d="M90 158h200"/><path d="M1110 158h-200"/></g>
+<rect x="595" y="153" width="10" height="10" rx="3" fill="#d9a323"/>
+</svg>

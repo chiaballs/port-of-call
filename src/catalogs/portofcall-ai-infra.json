@@ -1,0 +1,472 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "portofcall-ai-infra",
+  "name": "AI Compute, Sandboxes & Agent Infrastructure",
+  "tier": 1,
+  "description": "Directory of GPU and cloud compute, serverless sandboxes, inference APIs, headless browsers and backend infrastructure used to run AI agents.",
+  "version": 4,
+  "updated": "2026-12-25",
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-19",
+      "code": "init",
+      "summary": "init"
+    },
+    {
+      "version": 2,
+      "date": "2026-12-23",
+      "code": "updated",
+      "summary": "related-project cross-link added"
+    },
+    {
+      "version": 3,
+      "date": "2026-12-24",
+      "code": "updated",
+      "summary": "pre-launch cross-link removed"
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "code": "liveness_change",
+      "summary": "1 liveness -> degraded"
+    }
+  ],
+  "insuranceDirectory": false,
+  "providers": [
+    {
+      "id": "browserbase",
+      "name": "Browserbase",
+      "summary": "Headless browser infrastructure for AI agents, with a browser automation API and session tooling.",
+      "category": "headless-browser",
+      "interfaceType": "web_clickout",
+      "destinationUrl": "https://www.browserbase.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Managed cloud headless browser infrastructure for Playwright, Puppeteer, Selenium, and AI browser agents.",
+        "Provides official MCP server, REST API, TypeScript/Python SDKs, session replay, and managed proxies.",
+        "Self-serve free tier available with limited browser hours and concurrency; higher concurrency requires paid tiers."
+      ],
+      "factsNote": "Verified from Browserbase public docs & pricing page on 2026-12-21. Pricing not listed.",
+      "network": null,
+      "networkEvidenceUrl": null,
+      "networkCheckedOn": null,
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": true,
+        "payAsYouGo": true,
+        "selfServeSignup": true,
+        "hasWebhooks": "yes",
+        "hasCli": "no",
+        "hasSdk": "yes",
+        "soc2": "yes",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Monthly self-serve subscription or custom enterprise"
+        },
+        "freeTierLimits": "Limited browser hours and single concurrent session on free tier",
+        "coverage": "Global cloud regions",
+        "dealbreakers": [
+          "Free tier caps concurrent browser sessions and monthly browser minutes.",
+          "Advanced stealth/residential proxy features and HIPAA BAAs are gated to higher paid or enterprise tiers."
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Browserbase public documentation & security pages"
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "cloudflare-workers",
+      "name": "Cloudflare Workers",
+      "summary": "Edge serverless compute platform with Workers AI inference and related developer platform services.",
+      "category": "edge-serverless",
+      "interfaceType": "web_clickout",
+      "destinationUrl": "https://workers.cloudflare.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Global edge serverless JavaScript/TypeScript/Wasm runtime with integrated KV, R2, D1, Queues, and Durable Objects.",
+        "Offers official Cloudflare MCP servers, Wrangler CLI, REST API, and generous daily free-tier request allowance.",
+        "Usage-based pay-as-you-go billing on paid plan with zero cold-start V8 isolate architecture."
+      ],
+      "factsNote": "Verified from Cloudflare Workers public docs & trust center on 2026-12-21. Pricing not listed.",
+      "network": null,
+      "networkEvidenceUrl": null,
+      "networkCheckedOn": null,
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": true,
+        "payAsYouGo": true,
+        "selfServeSignup": true,
+        "hasWebhooks": "yes",
+        "hasCli": "yes",
+        "hasSdk": "yes",
+        "soc2": "yes",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Free tier or monthly pay-as-you-go"
+        },
+        "freeTierLimits": "Daily request and CPU-time limits per account on Workers Free",
+        "coverage": "Global edge network (300+ cities)",
+        "dealbreakers": [
+          "V8 isolate runtime is not a full Linux VM; native OS binaries require Cloudflare Containers or external compute.",
+          "Free tier enforces strict per-request CPU time and daily request caps."
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Cloudflare Workers public docs & trust center"
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "summary": "Cloud infrastructure provider offering virtual machines (Droplets), GPU instances, managed databases and app hosting.",
+      "category": "cloud-compute",
+      "interfaceType": "web_clickout",
+      "destinationUrl": "https://www.digitalocean.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Developer cloud offering Droplets (VMs), Managed Kubernetes, App Platform, Managed Databases, and GPU Droplets.",
+        "Provides official MCP server, REST API, doctl CLI, Terraform provider, and predictable monthly/hourly billing.",
+        "Self-serve signup with SOC 2 Type II and GDPR documentation."
+      ],
+      "factsNote": "Verified from DigitalOcean public docs & trust center on 2026-12-21. Pricing not listed.",
+      "network": "flexoffers",
+      "networkEvidenceUrl": "https://www.flexoffers.com/affiliate-programs/digitalocean-affiliate-program/",
+      "networkCheckedOn": "2026-12-19",
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": "unknown",
+        "payAsYouGo": true,
+        "selfServeSignup": true,
+        "hasWebhooks": "yes",
+        "hasCli": "yes",
+        "hasSdk": "yes",
+        "soc2": "yes",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Hourly pay-as-you-go capped at monthly rate"
+        },
+        "coverage": "Global cloud data centers (North America, Europe, Asia, Australia)",
+        "fallbackFor": [
+          {
+            "id": "vultr",
+            "reasonCode": "managed_app_platform"
+          }
+        ],
+        "dealbreakers": [
+          "Requires a valid payment method on signup; no permanent always-free VM tier.",
+          "New accounts may face initial droplet or GPU quota limits until account history is established."
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "DigitalOcean public docs & trust center"
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "e2b",
+      "name": "E2B",
+      "summary": "Cloud sandboxes for running AI-generated code in isolated environments.",
+      "category": "code-sandbox",
+      "interfaceType": "web_clickout",
+      "destinationUrl": "https://e2b.dev/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Open-source cloud sandboxes (Firecracker microVMs) built for running untrusted AI-generated code and computer-use agents.",
+        "Provides official MCP server, REST API, E2B CLI, and Python/JavaScript SDKs.",
+        "Hobby tier includes one-time starter credits with up to 1-hour continuous sandbox runtime and 10 concurrent sandboxes."
+      ],
+      "factsNote": "Verified from E2B public docs & billing limits page on 2026-12-21. Pricing not listed.",
+      "network": null,
+      "networkEvidenceUrl": null,
+      "networkCheckedOn": null,
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": true,
+        "payAsYouGo": true,
+        "selfServeSignup": true,
+        "hasWebhooks": "unknown",
+        "hasCli": "yes",
+        "hasSdk": "yes",
+        "soc2": "yes",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Hobby usage-based or monthly Pro/Enterprise"
+        },
+        "freeTierLimits": "One-time starter credits, 1-hour max continuous runtime, and 10 concurrent sandboxes on Hobby",
+        "coverage": "Global cloud access",
+        "dealbreakers": [
+          "Hobby tier caps continuous sandbox runtime at 1 hour and concurrency at 10 sandboxes.",
+          "Sandboxes are ephemeral by default; persistent state must be exported or stored externally."
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "E2B public billing & enterprise docs"
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "runpod",
+      "name": "RunPod",
+      "summary": "GPU cloud for on-demand pods and serverless inference endpoints.",
+      "category": "gpu-cloud",
+      "interfaceType": "web_clickout",
+      "destinationUrl": "https://www.runpod.io/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "GPU cloud platform offering on-demand GPU Pods, Serverless GPU endpoints, and custom container templates.",
+        "Provides official MCP server, GraphQL/REST APIs, runpodctl CLI, Python SDK, and per-second serverless billing.",
+        "Offers Secure Cloud (vetted data centers with ISO 27001 / GDPR-eligible regions) and Community Cloud."
+      ],
+      "factsNote": "Verified from RunPod public docs & security pages on 2026-12-21. Pricing not listed.",
+      "network": null,
+      "networkEvidenceUrl": null,
+      "networkCheckedOn": null,
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": "unknown",
+        "payAsYouGo": true,
+        "selfServeSignup": true,
+        "hasWebhooks": "yes",
+        "hasCli": "yes",
+        "hasSdk": "yes",
+        "soc2": "unknown",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Prepaid credit balance; per-second / per-minute usage billing"
+        },
+        "coverage": "Global GPU data centers (North America, Europe)",
+        "dealbreakers": [
+          "Requires prepaid credit funding before launching GPU Pods or Serverless workers; no permanent free GPU tier.",
+          "Community Cloud hosts have lower compliance guarantees than Secure Cloud and can be interrupted."
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "RunPod public docs & security compliance pages"
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "summary": "Managed Postgres backend with pgvector, authentication, storage and APIs.",
+      "category": "backend-database",
+      "interfaceType": "web_clickout",
+      "destinationUrl": "https://supabase.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Open-source Postgres developer platform with Auth, Storage, Edge Functions, Realtime, pgvector, and auto-generated REST/GraphQL APIs.",
+        "Provides official MCP server, Supabase CLI, REST API, client SDKs, and database webhooks.",
+        "Free tier supports up to 2 active projects; inactive free projects are paused after 7 days of no activity."
+      ],
+      "factsNote": "Verified from Supabase public docs & trust pages on 2026-12-21. Pricing not listed.",
+      "network": null,
+      "networkEvidenceUrl": null,
+      "networkCheckedOn": null,
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": true,
+        "payAsYouGo": "unknown",
+        "selfServeSignup": true,
+        "hasWebhooks": "yes",
+        "hasCli": "yes",
+        "hasSdk": "yes",
+        "soc2": "yes",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Free tier or monthly per-organization subscription"
+        },
+        "freeTierLimits": "Up to 2 free projects with database/bandwidth caps; inactive projects pause after 7 days",
+        "coverage": "Global AWS regions",
+        "dealbreakers": [
+          "Free-tier projects automatically pause after 7 days of inactivity.",
+          "HIPAA compliance and custom point-in-time recovery require higher paid tiers or add-ons."
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Supabase public docs & security pages"
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "summary": "Inference, fine-tuning and dedicated endpoint platform for open models, with an API.",
+      "category": "inference-api",
+      "interfaceType": "web_clickout",
+      "destinationUrl": "https://www.together.ai/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Open-weights AI inference, fine-tuning, and dedicated GPU cluster API platform (OpenAI-compatible REST endpoints).",
+        "Provides official MCP server, REST API, Python/TypeScript SDKs, and CLI for serverless and dedicated deployments.",
+        "Token-based pay-as-you-go billing with SOC 2 Type II and GDPR compliance options."
+      ],
+      "factsNote": "Verified from Together AI public docs & trust pages on 2026-12-21. Pricing not listed.",
+      "network": null,
+      "networkEvidenceUrl": null,
+      "networkCheckedOn": null,
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": "unknown",
+        "payAsYouGo": true,
+        "selfServeSignup": true,
+        "hasWebhooks": "unknown",
+        "hasCli": "yes",
+        "hasSdk": "yes",
+        "soc2": "yes",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Pay-as-you-go token billing or dedicated cluster commitment"
+        },
+        "coverage": "Global API access",
+        "dealbreakers": [
+          "Serverless rate limits scale by spend tier; sustained high throughput requires dedicated endpoints.",
+          "No permanent free inference tier beyond promotional starter credits when offered."
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Together AI public docs & trust center"
+      },
+      "liveness": "ok",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    },
+    {
+      "id": "vultr",
+      "name": "Vultr",
+      "summary": "Cloud compute provider offering virtual machines, bare metal and GPU instances.",
+      "category": "cloud-compute",
+      "interfaceType": "web_clickout",
+      "destinationUrl": "https://www.vultr.com/",
+      "affiliateUrlTemplate": null,
+      "affiliateConfigured": false,
+      "pricing": {
+        "status": "not_listed",
+        "note": "Pricing is not stored in this catalog. See the provider's official site for current pricing."
+      },
+      "facts": [
+        "Global cloud infrastructure provider offering Cloud Compute VMs, Bare Metal, Cloud GPU, Managed Databases, and Kubernetes.",
+        "Provides official MCP server, REST API, vultr-cli, and Terraform provider across 30+ global data center regions.",
+        "Hourly pay-as-you-go billing capped at monthly rates with SOC 2 Type II and GDPR compliance."
+      ],
+      "factsNote": "Verified from Vultr public docs & compliance pages on 2026-12-21. Pricing not listed.",
+      "network": null,
+      "networkEvidenceUrl": null,
+      "networkCheckedOn": null,
+      "agentReadiness": {
+        "hasOfficialMcp": true,
+        "hasRestApi": true,
+        "hasFreeTier": "unknown",
+        "payAsYouGo": true,
+        "selfServeSignup": true,
+        "hasWebhooks": "no",
+        "hasCli": "yes",
+        "hasSdk": "yes",
+        "soc2": "yes",
+        "gdpr": "yes",
+        "lastVerified": "2026-12-21"
+      },
+      "decision": {
+        "signupFriction": "self_serve",
+        "contractTerms": {
+          "renewalPriceHigherThanIntro": "no",
+          "minTerm": "Hourly pay-as-you-go capped at monthly rate"
+        },
+        "coverage": "Global (30+ data center locations across 6 continents)",
+        "fallbackFor": [
+          {
+            "id": "digitalocean",
+            "reasonCode": "wider_region_footprint"
+          }
+        ],
+        "dealbreakers": [
+          "Requires payment method verification before provisioning instances; no permanent always-free VM tier.",
+          "Stopped instances continue to accrue charges until destroyed unless using snapshot storage."
+        ],
+        "verifiedOn": "2026-12-21",
+        "sourceNote": "Vultr public docs & compliance pages"
+      },
+      "liveness": "degraded",
+      "lastVerifiedAt": "2026-12-25T15:31:13.677Z"
+    }
+  ],
+  "lastVerified": "2026-12-25T15:31:13.677Z",
+  "liveness": "degraded"
+}
