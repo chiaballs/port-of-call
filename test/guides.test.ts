@@ -92,7 +92,8 @@ describe("GET /guides and /guides/<slug>", () => {
     // No external provider links anywhere in body (all outbound links must stay internal handoffs)
     const hrefs = [...body.matchAll(/<a[^>]+href="([^"]+)"/g)].map((m) => m[1] ?? "");
     for (const href of hrefs) {
-      expect(href.startsWith("/") || href.startsWith("#"), `unexpected external link: ${href}`).toBe(true);
+      const sourceLink = href === "https://github.com/chiaballs/port-of-call" || href === "https://github.com/chiaballs/port-of-call/issues" || href === "https://github.com/chiaballs/port-of-call/blob/main/CONTRIBUTING.md";
+      expect(href.startsWith("/") || href.startsWith("#") || sourceLink, `unexpected external link: ${href}`).toBe(true);
     }
   });
 

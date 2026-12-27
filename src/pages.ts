@@ -71,7 +71,11 @@ function layout(
 <nav class="footer-nav" aria-label="Footer"><strong>Site</strong><a href="/">Home</a><a href="/#pillar-1">Agent &amp; dev infrastructure</a><a href="/#pillar-2">SMB back-office tools</a><a href="/#pillar-3">Paid micro-tools</a><a href="/guides">Guides</a><a href="/blog/">Blog</a><a href="/spec-sheet.json">Spec Sheet (JSON)</a><a href="/about">About &amp; Methodology</a><a href="/status">Status</a><a href="/sitemap.xml">Sitemap</a></nav>
 <nav class="footer-nav" aria-label="Policies"><strong>Policies</strong><a href="/disclosures">Disclosures</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/contact">Contact &amp; Corrections</a></nav>
 </div>
-<div class="wrap"><p class="footer-disclosure">${e(FTC_DISCLOSURE)}</p><p class="muted small">&copy; Port of Call. All provider names and trademarks belong to their respective owners.</p></div></footer>
+<div class="wrap"><p class="footer-disclosure">${e(FTC_DISCLOSURE)}</p><p class="muted small">&copy; Port of Call. All provider names and trademarks belong to their respective owners.</p></div>
+<div class="wrap lf-source">
+<nav class="footer-nav" aria-label="Source and contributing"><strong>Source &amp; Contributing</strong><span class="lf-source-links"><a href="https://github.com/chiaballs/port-of-call">GitHub repository</a><a href="https://github.com/chiaballs/port-of-call/issues">Issue tracker</a><a href="https://github.com/chiaballs/port-of-call/blob/main/CONTRIBUTING.md">Contributing guide</a></span></nav>
+</div>
+</footer>
 </body></html>`;
 }
 
